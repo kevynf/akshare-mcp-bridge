@@ -5,33 +5,33 @@
   "mcp_adapter_accepted": 1086,
   "mcp_adapter_acceptance_rate": 0.9963302752293578,
   "status_counts": {
-    "failed": 204,
-    "passed_empty": 21,
-    "passed": 778,
-    "timeout": 83,
+    "passed": 793,
+    "failed": 199,
+    "passed_empty": 19,
+    "timeout": 75,
     "fixture_required": 4
   },
   "status_rates": {
-    "failed": 0.1871559633027523,
-    "passed_empty": 0.01926605504587156,
-    "passed": 0.7137614678899082,
-    "timeout": 0.07614678899082569,
+    "passed": 0.7275229357798165,
+    "failed": 0.18256880733944955,
+    "passed_empty": 0.01743119266055046,
+    "timeout": 0.06880733944954129,
     "fixture_required": 0.003669724770642202
   },
   "scope_counts": {
-    "upstream_transport": 38,
-    "akshare_runtime": 121,
-    "provider_success": 799,
-    "upstream_timeout": 83,
-    "upstream_response": 45,
+    "provider_success": 812,
+    "akshare_runtime": 123,
+    "upstream_transport": 29,
+    "upstream_timeout": 75,
+    "upstream_response": 47,
     "fixture": 4
   },
   "scope_rates": {
-    "upstream_transport": 0.03486238532110092,
-    "akshare_runtime": 0.11100917431192661,
-    "provider_success": 0.7330275229357798,
-    "upstream_timeout": 0.07614678899082569,
-    "upstream_response": 0.04128440366972477,
+    "provider_success": 0.744954128440367,
+    "akshare_runtime": 0.11284403669724771,
+    "upstream_transport": 0.026605504587155965,
+    "upstream_timeout": 0.06880733944954129,
+    "upstream_response": 0.043119266055045874,
     "fixture": 0.003669724770642202
   },
   "documentation": {
