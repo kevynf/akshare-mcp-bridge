@@ -12,22 +12,22 @@
 
 | 状态 | 数量 | 占比 |
 | --- | ---: | ---: |
-| `failed` | 199 / 1090 | 18.26% |
+| `failed` | 212 / 1090 | 19.45% |
 | `fixture_required` | 4 / 1090 | 0.37% |
-| `passed` | 793 / 1090 | 72.75% |
-| `passed_empty` | 19 / 1090 | 1.74% |
-| `timeout` | 75 / 1090 | 6.88% |
+| `passed` | 776 / 1090 | 71.19% |
+| `passed_empty` | 22 / 1090 | 2.02% |
+| `timeout` | 76 / 1090 | 6.97% |
 
 ## 结果范围
 
 | 范围 | 数量 | 占比 |
 | --- | ---: | ---: |
-| `akshare_runtime` | 123 / 1090 | 11.28% |
+| `akshare_runtime` | 129 / 1090 | 11.83% |
 | `fixture` | 4 / 1090 | 0.37% |
-| `provider_success` | 812 / 1090 | 74.50% |
-| `upstream_response` | 47 / 1090 | 4.31% |
-| `upstream_timeout` | 75 / 1090 | 6.88% |
-| `upstream_transport` | 29 / 1090 | 2.66% |
+| `provider_success` | 798 / 1090 | 73.21% |
+| `upstream_response` | 42 / 1090 | 3.85% |
+| `upstream_timeout` | 76 / 1090 | 6.97% |
+| `upstream_transport` | 41 / 1090 | 3.76% |
 
 每个接口的精确结果见 `ledger.csv`。
 
