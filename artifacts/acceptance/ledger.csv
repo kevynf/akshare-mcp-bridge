@@ -1,1091 +1,1091 @@
 ﻿name,status,scope,error_type,duration_seconds,error
-air_city_table,failed,akshare_runtime,ValueError,0.963471,ValueError: No tables found
-air_quality_hebei,failed,akshare_runtime,ConnectTimeout,10.141448,"ConnectTimeout: HTTPConnectionPool(host='218.11.10.130', port=8080): Max retries exceeded with url: /api/hour/130000.xml (Caused by ConnectTimeoutError(<HTTPConnection(host='218.11.10.130', port=8080) at 0x7cbb4ca4aba0>, 'Connection to 218.11.10.130 timed out. (connect timeout=10)'))"
-air_quality_hist,failed,akshare_runtime,DataParsingError,1.442394,"DataParsingError: 真气网首页中未找到加密密钥 ['akb33', 'akb34', 'akb35', 'akb36', 'akb48']，上游可能已改版"
-air_quality_rank,failed,akshare_runtime,ValueError,1.358612,ValueError: No tables found
-air_quality_watch_point,passed_empty,provider_success,,1.085359,
-amac_aoin_info,passed,provider_success,,10.990629,
-amac_fund_abs,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+air_city_table,failed,akshare_runtime,ValueError,1.115946,ValueError: No tables found
+air_quality_hebei,failed,akshare_runtime,ConnectTimeout,10.265153,"ConnectTimeout: HTTPConnectionPool(host='218.11.10.130', port=8080): Max retries exceeded with url: /api/hour/130000.xml (Caused by ConnectTimeoutError(<HTTPConnection(host='218.11.10.130', port=8080) at 0x7f171a23aba0>, 'Connection to 218.11.10.130 timed out. (connect timeout=10)'))"
+air_quality_hist,failed,akshare_runtime,DataParsingError,1.545006,"DataParsingError: 真气网首页中未找到加密密钥 ['akb33', 'akb34', 'akb35', 'akb36', 'akb48']，上游可能已改版"
+air_quality_rank,failed,akshare_runtime,ValueError,1.116433,ValueError: No tables found
+air_quality_watch_point,passed_empty,provider_success,,1.575912,
+amac_aoin_info,failed,akshare_runtime,ReadTimeout,14.370457,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_fund_abs,failed,akshare_runtime,ReadTimeout,17.908679,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
 amac_fund_account_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_fund_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_fund_sub_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_futures_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_manager_cancelled_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_manager_classify_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_manager_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_member_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_member_sub_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-amac_person_bond_org_list,passed,provider_success,,1.428493,
-amac_person_fund_org_list,passed,provider_success,,11.696003,
-amac_securities_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-article_epu_index,passed,provider_success,,0.46754,
-article_ff_crr,passed,provider_success,,0.752826,
-article_rlab_rv,failed,akshare_runtime,AttributeError,0.243282,AttributeError: 'NoneType' object has no attribute 'get_text'
+amac_fund_info,failed,akshare_runtime,ReadTimeout,12.499659,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_fund_sub_info,failed,akshare_runtime,ReadTimeout,14.429542,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_futures_info,failed,akshare_runtime,ReadTimeout,14.915354,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_manager_cancelled_info,failed,akshare_runtime,ReadTimeout,14.725705,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_manager_classify_info,failed,akshare_runtime,ReadTimeout,22.57033,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_manager_info,failed,akshare_runtime,ReadTimeout,13.258827,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_member_info,failed,akshare_runtime,ReadTimeout,16.006563,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_member_sub_info,failed,akshare_runtime,ReadTimeout,23.362607,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_person_bond_org_list,passed,provider_success,,1.631348,
+amac_person_fund_org_list,failed,akshare_runtime,ReadTimeout,12.915508,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+amac_securities_info,failed,akshare_runtime,ReadTimeout,15.897536,"ReadTimeout: HTTPSConnectionPool(host='gs.amac.org.cn', port=443): Read timed out. (read timeout=10)"
+article_epu_index,passed,provider_success,,0.363983,
+article_ff_crr,passed,provider_success,,0.514852,
+article_rlab_rv,failed,akshare_runtime,AttributeError,0.534495,AttributeError: 'NoneType' object has no attribute 'get_text'
 bank_fjcf_table_detail,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-bond_available_index_cbond,passed,provider_success,,0.393977,
-bond_buy_back_hist_em,failed,akshare_runtime,Push2RateLimitError,1.050709,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-bond_cash_summary_sse,passed,provider_success,,1.108149,
-bond_cb_adj_logs_jsl,passed,provider_success,,1.442244,
-bond_cb_index_jsl,passed,provider_success,,1.617489,
-bond_cb_jsl,passed,provider_success,,1.260458,
-bond_cb_profile_sina,passed,provider_success,,2.731282,
-bond_cb_redeem_jsl,passed,provider_success,,1.839637,
-bond_cb_summary_sina,passed,provider_success,,2.647551,
-bond_china_close_return,failed,akshare_runtime,KeyError,1.768594,KeyError: 'newDateValue'
-bond_china_close_return_map,passed,provider_success,,1.010198,
-bond_china_yield,passed,provider_success,,14.394659,
-bond_composite_index_cbond,passed,provider_success,,4.505247,
-bond_corporate_issue_cninfo,passed,provider_success,,2.051771,
-bond_cov_comparison,failed,akshare_runtime,Push2RateLimitError,1.306605,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-bond_cov_issue_cninfo,passed,provider_success,,2.471841,
-bond_cov_stock_issue_cninfo,passed,provider_success,,2.108801,
-bond_deal_summary_sse,failed,upstream_transport,ConnectionError,0.701935,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-bond_debt_nafmii,failed,upstream_response,JSONDecodeError,0.826692,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-bond_gb_us_sina,passed,provider_success,,1.363504,
-bond_gb_zh_sina,passed,provider_success,,1.72852,
-bond_index_general_cbond,passed,provider_success,,2.521625,
-bond_info_cm,failed,akshare_runtime,KeyError,0.56527,KeyError: 'pageTotal'
-bond_info_cm_query,failed,akshare_runtime,KeyError,1.540423,KeyError: 'bondRtngShrt'
-bond_info_detail_cm,failed,akshare_runtime,KeyError,1.548792,KeyError: 'pageTotal'
-bond_local_government_issue_cninfo,passed,provider_success,,1.591594,
-bond_new_composite_index_cbond,passed,provider_success,,3.644942,
-bond_sh_buy_back_em,passed,provider_success,,1.950043,
-bond_spot_deal,passed,provider_success,,1.328254,
-bond_spot_quote,passed,provider_success,,1.284314,
-bond_sz_buy_back_em,failed,upstream_response,JSONDecodeError,1.352538,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-bond_treasure_issue_cninfo,passed,provider_success,,1.191814,
-bond_treasury_index_cbond,passed,provider_success,,2.023351,
-bond_zh_cov,passed,provider_success,,15.312246,
-bond_zh_cov_info,passed,provider_success,,0.674058,
-bond_zh_cov_info_ths,passed,provider_success,,2.028253,
-bond_zh_cov_value_analysis,passed,provider_success,,2.27724,
-bond_zh_hs_cov_daily,passed,provider_success,,1.822567,
-bond_zh_hs_cov_min,failed,akshare_runtime,Push2RateLimitError,1.460161,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-bond_zh_hs_cov_pre_min,failed,akshare_runtime,TypeError,1.970394,TypeError: 'NoneType' object is not subscriptable
-bond_zh_hs_cov_spot,passed,provider_success,,2.443887,
-bond_zh_hs_daily,passed,provider_success,,1.127923,
-bond_zh_hs_spot,failed,akshare_runtime,DataParsingError,2.605043,DataParsingError: 无法解析上游返回的数据：Expecting value: line 1 column 1 (char 0)；附近内容：''
-bond_zh_us_rate,passed,provider_success,,9.827863,
-business_value_artist,failed,upstream_response,JSONDecodeError,1.442743,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-car_market_cate_cpca,failed,akshare_runtime,KeyError,1.277855,KeyError: '2026年'
-car_market_country_cpca,passed,provider_success,,1.338149,
-car_market_fuel_cpca,passed,provider_success,,1.841161,
-car_market_man_rank_cpca,passed,provider_success,,1.597924,
-car_market_segment_cpca,passed,provider_success,,1.547227,
-car_market_total_cpca,passed,provider_success,,1.583039,
-crypto_bitcoin_cme,passed,provider_success,,0.86317,
-crypto_bitcoin_hold_report,passed,provider_success,,1.036376,
-crypto_js_spot,passed,provider_success,,1.063568,
-currency_boc_safe,passed,provider_success,,6.182976,
-currency_boc_sina,passed,provider_success,,4.080086,
-currency_convert,failed,akshare_runtime,KeyError,0.962681,KeyError: 'timestamp'
-currency_currencies,passed_empty,provider_success,,0.844155,
-currency_history,failed,akshare_runtime,KeyError,0.38216,KeyError: 'date'
-currency_latest,failed,akshare_runtime,KeyError,0.925734,KeyError: 'date'
-currency_pair_map,failed,akshare_runtime,KeyError,0.526643,KeyError: '美元'
-currency_time_series,passed_empty,provider_success,,0.887745,
-drewry_wci_index,passed,provider_success,,0.561939,
-energy_carbon_bj,failed,akshare_runtime,AttributeError,1.824996,AttributeError: 'NoneType' object has no attribute 'find'
+bond_available_index_cbond,passed,provider_success,,0.113262,
+bond_buy_back_hist_em,failed,akshare_runtime,Push2RateLimitError,2.40098,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+bond_cash_summary_sse,passed,provider_success,,1.429156,
+bond_cb_adj_logs_jsl,passed,provider_success,,1.20575,
+bond_cb_index_jsl,passed,provider_success,,1.997561,
+bond_cb_jsl,passed,provider_success,,1.672495,
+bond_cb_profile_sina,passed,provider_success,,1.640047,
+bond_cb_redeem_jsl,passed,provider_success,,1.562446,
+bond_cb_summary_sina,passed,provider_success,,1.912743,
+bond_china_close_return,failed,akshare_runtime,KeyError,1.757954,KeyError: 'newDateValue'
+bond_china_close_return_map,passed,provider_success,,0.868285,
+bond_china_yield,passed,provider_success,,16.6742,
+bond_composite_index_cbond,passed,provider_success,,6.100513,
+bond_corporate_issue_cninfo,passed,provider_success,,2.443261,
+bond_cov_comparison,failed,akshare_runtime,Push2RateLimitError,5.242131,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+bond_cov_issue_cninfo,passed,provider_success,,2.2304,
+bond_cov_stock_issue_cninfo,passed,provider_success,,2.942334,
+bond_deal_summary_sse,passed,provider_success,,2.314752,
+bond_debt_nafmii,failed,upstream_response,JSONDecodeError,0.780431,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+bond_gb_us_sina,passed,provider_success,,1.101188,
+bond_gb_zh_sina,passed,provider_success,,1.38448,
+bond_index_general_cbond,passed,provider_success,,3.496327,
+bond_info_cm,failed,akshare_runtime,KeyError,0.684749,KeyError: 'pageTotal'
+bond_info_cm_query,failed,akshare_runtime,KeyError,1.114627,KeyError: 'bondRtngShrt'
+bond_info_detail_cm,failed,akshare_runtime,KeyError,1.42466,KeyError: 'pageTotal'
+bond_local_government_issue_cninfo,passed,provider_success,,3.8292,
+bond_new_composite_index_cbond,passed,provider_success,,4.581783,
+bond_sh_buy_back_em,passed,provider_success,,2.016017,
+bond_spot_deal,passed,provider_success,,2.122961,
+bond_spot_quote,passed,provider_success,,0.992334,
+bond_sz_buy_back_em,failed,akshare_runtime,ReadTimeout,10.467296,"ReadTimeout: HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+bond_treasure_issue_cninfo,passed,provider_success,,1.431448,
+bond_treasury_index_cbond,passed,provider_success,,2.889149,
+bond_zh_cov,passed,provider_success,,12.919193,
+bond_zh_cov_info,passed,provider_success,,0.954437,
+bond_zh_cov_info_ths,passed,provider_success,,1.59548,
+bond_zh_cov_value_analysis,passed,provider_success,,2.008417,
+bond_zh_hs_cov_daily,passed,provider_success,,2.04062,
+bond_zh_hs_cov_min,failed,akshare_runtime,TypeError,1.064304,TypeError: 'NoneType' object is not subscriptable
+bond_zh_hs_cov_pre_min,failed,upstream_response,JSONDecodeError,13.038365,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+bond_zh_hs_cov_spot,passed,provider_success,,4.138784,
+bond_zh_hs_daily,passed,provider_success,,1.844103,
+bond_zh_hs_spot,failed,akshare_runtime,DataParsingError,6.399758,DataParsingError: 无法解析上游返回的数据：Expecting value: line 1 column 1 (char 0)；附近内容：''
+bond_zh_us_rate,passed,provider_success,,8.005491,
+business_value_artist,failed,upstream_response,JSONDecodeError,3.944458,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+car_market_cate_cpca,failed,akshare_runtime,KeyError,1.951571,KeyError: '2026年'
+car_market_country_cpca,passed,provider_success,,1.810868,
+car_market_fuel_cpca,passed,provider_success,,1.668421,
+car_market_man_rank_cpca,passed,provider_success,,1.986921,
+car_market_segment_cpca,passed,provider_success,,1.1309,
+car_market_total_cpca,passed,provider_success,,1.888445,
+crypto_bitcoin_cme,passed,provider_success,,0.958435,
+crypto_bitcoin_hold_report,passed,provider_success,,1.207807,
+crypto_js_spot,passed,provider_success,,1.297485,
+currency_boc_safe,passed,provider_success,,14.328224,
+currency_boc_sina,passed,provider_success,,4.500618,
+currency_convert,failed,akshare_runtime,KeyError,0.654657,KeyError: 'timestamp'
+currency_currencies,passed_empty,provider_success,,0.695892,
+currency_history,failed,akshare_runtime,KeyError,0.554795,KeyError: 'date'
+currency_latest,failed,akshare_runtime,KeyError,0.940787,KeyError: 'date'
+currency_pair_map,failed,akshare_runtime,KeyError,0.233428,KeyError: '美元'
+currency_time_series,passed_empty,provider_success,,0.493742,
+drewry_wci_index,passed,provider_success,,0.771638,
+energy_carbon_bj,failed,akshare_runtime,AttributeError,2.154898,AttributeError: 'NoneType' object has no attribute 'find'
 energy_carbon_eu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-energy_carbon_gz,failed,akshare_runtime,ConnectTimeout,10.34132,"ConnectTimeout: HTTPConnectionPool(host='ets.cnemission.com', port=80): Max retries exceeded with url: /carbon/portalIndex/markethistory?Top=1&beginTime=2010-01-01&endTime=2030-09-12 (Caused by ConnectTimeoutError(<HTTPConnection(host='ets.cnemission.com', port=80) at 0x751652d62ba0>, 'Connection to ets.cnemission.com timed out. (connect timeout=10)'))"
-energy_carbon_hb,failed,upstream_transport,ConnectionError,10.167911,"ConnectionError: HTTPSConnectionPool(host='www.hbets.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPSConnection(host='www.hbets.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+energy_carbon_gz,failed,akshare_runtime,ConnectTimeout,10.662628,"ConnectTimeout: HTTPConnectionPool(host='ets.cnemission.com', port=80): Max retries exceeded with url: /carbon/portalIndex/markethistory?Top=1&beginTime=2010-01-01&endTime=2030-09-12 (Caused by ConnectTimeoutError(<HTTPConnection(host='ets.cnemission.com', port=80) at 0x7f635ea46ba0>, 'Connection to ets.cnemission.com timed out. (connect timeout=10)'))"
+energy_carbon_hb,failed,upstream_transport,ConnectionError,10.268975,"ConnectionError: HTTPSConnectionPool(host='www.hbets.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPSConnection(host='www.hbets.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
 energy_carbon_sz,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-energy_oil_detail,passed,provider_success,,0.697085,
-energy_oil_hist,passed,provider_success,,0.818563,
-forbes_rank,passed,provider_success,,5.080129,
-forex_hist_em,failed,akshare_runtime,Push2RateLimitError,0.802748,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-forex_spot_em,failed,upstream_transport,HTTPError,8.792434,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=2&invt=2&fs=m%3A119%2Cm%3A120%2Cm%3A133&fields=f12%2Cf13%2Cf14%2Cf1%2Cf2%2Cf4%2Cf3%2Cf152%2Cf17%2Cf18%2Cf15%2Cf16&fid=f3&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
-fortune_rank,passed,provider_success,,2.250663,
-fred_md,passed,provider_success,,1.614627,
-fred_qd,passed,provider_success,,2.091112,
-fund_announcement_dividend_em,passed,provider_success,,0.77013,
-fund_announcement_personnel_em,passed,provider_success,,0.850746,
-fund_announcement_report_em,passed,provider_success,,1.210621,
-fund_aum_em,passed,provider_success,,1.471601,
-fund_aum_hist_em,passed,provider_success,,1.691188,
-fund_aum_trend_em,passed,provider_success,,1.446578,
-fund_balance_position_lg,passed,provider_success,,1.879944,
-fund_cf_em,passed,provider_success,,1.876063,
-fund_etf_category_sina,passed,provider_success,,1.459404,
-fund_etf_category_ths,passed,provider_success,,2.576343,
-fund_etf_dividend_sina,passed,provider_success,,1.070842,
-fund_etf_fund_daily_em,passed,provider_success,,0.741609,
+energy_oil_detail,passed,provider_success,,2.067294,
+energy_oil_hist,passed,provider_success,,0.629112,
+forbes_rank,passed,provider_success,,4.477739,
+forex_hist_em,failed,akshare_runtime,Push2RateLimitError,0.765631,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+forex_spot_em,passed,provider_success,,6.13127,
+fortune_rank,passed,provider_success,,3.047753,
+fred_md,passed,provider_success,,1.404876,
+fred_qd,passed,provider_success,,1.231654,
+fund_announcement_dividend_em,passed,provider_success,,2.752718,
+fund_announcement_personnel_em,passed,provider_success,,1.905905,
+fund_announcement_report_em,passed,provider_success,,1.96012,
+fund_aum_em,passed,provider_success,,3.050834,
+fund_aum_hist_em,passed,provider_success,,1.322572,
+fund_aum_trend_em,passed,provider_success,,0.972688,
+fund_balance_position_lg,passed,provider_success,,2.01047,
+fund_cf_em,passed,provider_success,,1.025519,
+fund_etf_category_sina,passed,provider_success,,1.350286,
+fund_etf_category_ths,passed,provider_success,,2.783613,
+fund_etf_dividend_sina,passed,provider_success,,1.070866,
+fund_etf_fund_daily_em,passed,provider_success,,1.066306,
 fund_etf_fund_info_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-fund_etf_hist_em,failed,akshare_runtime,Push2RateLimitError,0.637652,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-fund_etf_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.814054,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-fund_etf_hist_sina,passed,provider_success,,2.66778,
-fund_etf_holdings_tx,passed,provider_success,,5.818221,
-fund_etf_pcf,failed,upstream_transport,ConnectionError,0.299741,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-fund_etf_scale_sse,passed,provider_success,,1.649034,
-fund_etf_scale_szse,failed,upstream_transport,ConnectionError,3.724678,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-fund_etf_spot_em,failed,upstream_transport,HTTPError,10.704136,HTTPError: 502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3AMK0021%2Cb%3AMK0022%2Cb%3AMK0023%2Cb%3AMK0024%2Cb%3AMK0827&fields=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf23%2Cf24%2Cf25%2Cf22%2Cf11%2Cf30%2Cf31%2Cf32%2Cf33%2Cf34%2Cf35%2Cf38%2Cf62%2Cf63%2Cf64%2Cf65%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf115%2Cf124%2Cf128%2Cf136%2Cf152%2Cf184%2Cf297%2Cf402%2Cf441
-fund_etf_spot_ths,passed,provider_success,,1.428729,
-fund_exchange_rank_em,passed,provider_success,,2.96814,
-fund_fee_em,passed_empty,provider_success,,1.502437,
+fund_etf_hist_em,failed,akshare_runtime,Push2RateLimitError,0.664947,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+fund_etf_hist_min_em,failed,akshare_runtime,Push2RateLimitError,1.357393,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+fund_etf_hist_sina,passed,provider_success,,0.979,
+fund_etf_holdings_tx,passed,provider_success,,12.060398,
+fund_etf_pcf,passed,provider_success,,3.219541,
+fund_etf_scale_sse,passed,provider_success,,5.179982,
+fund_etf_scale_szse,failed,upstream_transport,ConnectionError,2.063537,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+fund_etf_spot_em,failed,upstream_transport,HTTPError,12.915718,HTTPError: 502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3AMK0021%2Cb%3AMK0022%2Cb%3AMK0023%2Cb%3AMK0024%2Cb%3AMK0827&fields=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf23%2Cf24%2Cf25%2Cf22%2Cf11%2Cf30%2Cf31%2Cf32%2Cf33%2Cf34%2Cf35%2Cf38%2Cf62%2Cf63%2Cf64%2Cf65%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf115%2Cf124%2Cf128%2Cf136%2Cf152%2Cf184%2Cf297%2Cf402%2Cf441
+fund_etf_spot_ths,passed,provider_success,,2.827317,
+fund_exchange_rank_em,passed,provider_success,,3.121487,
+fund_fee_em,passed_empty,provider_success,,1.362688,
 fund_fh_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 fund_fh_rank_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-fund_financial_fund_daily_em,passed_empty,provider_success,,0.953306,
+fund_financial_fund_daily_em,passed_empty,provider_success,,1.263176,
 fund_financial_fund_info_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-fund_graded_fund_daily_em,passed,provider_success,,4.999141,
+fund_graded_fund_daily_em,passed,provider_success,,7.86386,
 fund_graded_fund_info_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-fund_hk_fund_hist_em,passed,provider_success,,1.967868,
-fund_hk_rank_em,passed,provider_success,,1.562595,
-fund_hold_structure_em,passed,provider_success,,1.473532,
-fund_individual_achievement_xq,passed,provider_success,,0.875938,
-fund_individual_analysis_xq,passed,provider_success,,0.893629,
-fund_individual_basic_info_xq,passed,provider_success,,0.915016,
-fund_individual_detail_hold_xq,passed,provider_success,,0.718261,
-fund_individual_detail_info_xq,passed,provider_success,,0.705243,
-fund_individual_profit_probability_xq,passed,provider_success,,0.86459,
-fund_info_index_em,passed,provider_success,,2.491078,
-fund_info_ths,passed,provider_success,,1.286635,
-fund_lcx_rank_em,passed_empty,provider_success,,0.83312,
-fund_linghuo_position_lg,passed,provider_success,,1.766893,
-fund_lof_hist_em,failed,akshare_runtime,Push2RateLimitError,0.991404,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-fund_lof_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.860807,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-fund_lof_spot_em,failed,akshare_runtime,Push2RateLimitError,0.934681,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-fund_manager_em,passed,provider_success,,25.310346,
-fund_money_fund_daily_em,passed,provider_success,,1.718427,
+fund_hk_fund_hist_em,passed,provider_success,,4.898706,
+fund_hk_rank_em,passed,provider_success,,1.842821,
+fund_hold_structure_em,passed,provider_success,,1.425353,
+fund_individual_achievement_xq,passed,provider_success,,0.850791,
+fund_individual_analysis_xq,passed,provider_success,,0.926183,
+fund_individual_basic_info_xq,passed,provider_success,,0.744028,
+fund_individual_detail_hold_xq,passed,provider_success,,0.981715,
+fund_individual_detail_info_xq,passed,provider_success,,0.950549,
+fund_individual_profit_probability_xq,passed,provider_success,,0.889905,
+fund_info_index_em,passed,provider_success,,3.019456,
+fund_info_ths,passed,provider_success,,1.78098,
+fund_lcx_rank_em,passed_empty,provider_success,,4.393136,
+fund_linghuo_position_lg,passed,provider_success,,2.064757,
+fund_lof_hist_em,failed,akshare_runtime,Push2RateLimitError,1.045451,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+fund_lof_hist_min_em,failed,akshare_runtime,Push2RateLimitError,6.047012,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+fund_lof_spot_em,failed,akshare_runtime,Push2RateLimitError,1.47457,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+fund_manager_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+fund_money_fund_daily_em,passed,provider_success,,0.512331,
 fund_money_fund_info_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-fund_money_rank_em,passed,provider_success,,2.100349,
-fund_name_em,passed,provider_success,,0.371733,
-fund_new_found_em,passed,provider_success,,3.17802,
-fund_new_found_ths,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-fund_open_fund_daily_em,passed,provider_success,,4.041403,
-fund_open_fund_info_em,passed,provider_success,,0.445172,
-fund_open_fund_rank_em,passed,provider_success,,3.125301,
-fund_overview_em,passed,provider_success,,1.411948,
-fund_portfolio_bond_hold_em,failed,upstream_response,APIError,10.815405,"APIError: API Error: FundArchivesDatas request failed: HTTPSConnectionPool(host='fundf10.eastmoney.com', port=443): Read timed out. (read timeout=10) (Status code: None)"
-fund_portfolio_change_em,passed,provider_success,,4.009507,
-fund_portfolio_hold_em,passed,provider_success,,1.628435,
-fund_portfolio_industry_allocation_em,passed,provider_success,,1.097693,
-fund_purchase_em,passed,provider_success,,3.123287,
-fund_rating_all,passed,provider_success,,6.810941,
-fund_rating_ja,passed,provider_success,,3.912681,
-fund_rating_sh,passed,provider_success,,3.414208,
-fund_rating_zs,passed,provider_success,,5.641409,
-fund_report_asset_allocation_cninfo,passed,provider_success,,1.112328,
-fund_report_industry_allocation_cninfo,passed,provider_success,,2.278592,
-fund_report_stock_cninfo,passed,provider_success,,2.475989,
-fund_scale_change_em,passed,provider_success,,4.492846,
-fund_scale_close_sina,passed,provider_success,,1.567386,
-fund_scale_daily_szse,passed,provider_success,,3.099418,
-fund_scale_open_sina,passed,provider_success,,2.91148,
-fund_scale_structured_sina,passed,provider_success,,1.860187,
-fund_stock_position_lg,passed,provider_success,,1.981121,
-fund_value_estimation_em,passed,provider_success,,9.747626,
-futures_comex_inventory,passed,provider_success,,6.189784,
-futures_comm_info,passed,provider_success,,1.958194,
-futures_comm_js,passed,provider_success,,1.148757,
-futures_contract_detail,passed,provider_success,,0.659252,
-futures_contract_detail_em,failed,akshare_runtime,AttributeError,1.79643,AttributeError: 'NoneType' object has no attribute 'find'
-futures_contract_info_cffex,passed,provider_success,,1.002365,
-futures_contract_info_czce,passed,provider_success,,2.731788,
-futures_contract_info_dce,failed,upstream_transport,ConnectionError,3.892997,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-futures_contract_info_gfex,passed,provider_success,,8.374093,
-futures_contract_info_ine,passed,provider_success,,0.82876,
-futures_contract_info_shfe,passed,provider_success,,1.671472,
-futures_dce_position_rank,failed,upstream_response,BadZipFile,1.112487,BadZipFile: File is not a zip file
-futures_dce_position_rank_other,failed,akshare_runtime,IndexError,0.772959,IndexError: list index out of range
-futures_delivery_czce,passed,provider_success,,2.034912,
-futures_delivery_dce,failed,akshare_runtime,ValueError,0.80296,ValueError: No tables found
-futures_delivery_match_czce,passed,provider_success,,2.379962,
-futures_delivery_match_dce,failed,akshare_runtime,ValueError,0.577364,ValueError: No tables found
-futures_delivery_shfe,failed,upstream_transport,ConnectionError,0.407533,"ConnectionError: HTTPSConnectionPool(host='tsite.shfe.com.cn', port=443): Max retries exceeded with url: /data/dailydata/202312monthvarietystatistics.dat (Caused by NameResolutionError(""HTTPSConnection(host='tsite.shfe.com.cn', port=443): Failed to resolve 'tsite.shfe.com.cn' ([Errno -2] Name or service not known)""))"
+fund_money_rank_em,passed,provider_success,,2.309583,
+fund_name_em,passed,provider_success,,0.849576,
+fund_new_found_em,passed,provider_success,,2.934245,
+fund_new_found_ths,passed,provider_success,,16.55904,
+fund_open_fund_daily_em,passed,provider_success,,6.535116,
+fund_open_fund_info_em,passed,provider_success,,1.478992,
+fund_open_fund_rank_em,passed,provider_success,,3.017637,
+fund_overview_em,passed,provider_success,,1.994873,
+fund_portfolio_bond_hold_em,passed,provider_success,,1.633267,
+fund_portfolio_change_em,passed,provider_success,,1.973124,
+fund_portfolio_hold_em,passed,provider_success,,1.318237,
+fund_portfolio_industry_allocation_em,passed,provider_success,,2.427283,
+fund_purchase_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+fund_rating_all,passed,provider_success,,4.139907,
+fund_rating_ja,passed,provider_success,,6.48748,
+fund_rating_sh,passed,provider_success,,4.495926,
+fund_rating_zs,passed,provider_success,,6.349252,
+fund_report_asset_allocation_cninfo,passed,provider_success,,3.518284,
+fund_report_industry_allocation_cninfo,passed,provider_success,,1.265259,
+fund_report_stock_cninfo,passed,provider_success,,16.279428,
+fund_scale_change_em,passed,provider_success,,2.650392,
+fund_scale_close_sina,passed,provider_success,,1.317135,
+fund_scale_daily_szse,passed,provider_success,,1.590534,
+fund_scale_open_sina,passed,provider_success,,3.049847,
+fund_scale_structured_sina,passed,provider_success,,2.643743,
+fund_stock_position_lg,passed,provider_success,,2.153967,
+fund_value_estimation_em,passed,provider_success,,8.388172,
+futures_comex_inventory,passed,provider_success,,5.41878,
+futures_comm_info,passed,provider_success,,2.46965,
+futures_comm_js,passed,provider_success,,1.237736,
+futures_contract_detail,passed,provider_success,,0.748456,
+futures_contract_detail_em,failed,akshare_runtime,AttributeError,1.583065,AttributeError: 'NoneType' object has no attribute 'find'
+futures_contract_info_cffex,passed,provider_success,,1.032949,
+futures_contract_info_czce,passed,provider_success,,5.861549,
+futures_contract_info_dce,failed,upstream_transport,ConnectionError,3.489084,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+futures_contract_info_gfex,failed,upstream_response,JSONDecodeError,11.573122,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+futures_contract_info_ine,passed,provider_success,,1.666309,
+futures_contract_info_shfe,passed,provider_success,,4.648337,
+futures_dce_position_rank,failed,upstream_response,BadZipFile,0.763918,BadZipFile: File is not a zip file
+futures_dce_position_rank_other,failed,akshare_runtime,IndexError,1.084724,IndexError: list index out of range
+futures_delivery_czce,passed,provider_success,,4.470643,
+futures_delivery_dce,failed,akshare_runtime,ValueError,1.309406,ValueError: No tables found
+futures_delivery_match_czce,passed,provider_success,,4.040095,
+futures_delivery_match_dce,failed,akshare_runtime,ValueError,0.666803,ValueError: No tables found
+futures_delivery_shfe,failed,upstream_transport,ConnectionError,0.760135,"ConnectionError: HTTPSConnectionPool(host='tsite.shfe.com.cn', port=443): Max retries exceeded with url: /data/dailydata/202312monthvarietystatistics.dat (Caused by NameResolutionError(""HTTPSConnection(host='tsite.shfe.com.cn', port=443): Failed to resolve 'tsite.shfe.com.cn' ([Errno -2] Name or service not known)""))"
 futures_display_main_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-futures_fees_info,passed,provider_success,,3.251164,
-futures_foreign_commodity_realtime,passed,provider_success,,1.958779,
-futures_foreign_commodity_subscribe_exchange_symbol,passed,provider_success,,0.640241,
-futures_foreign_detail,passed,provider_success,,0.525466,
-futures_foreign_hist,passed,provider_success,,1.340673,
-futures_gfex_position_rank,passed_empty,provider_success,,8.592576,
-futures_gfex_warehouse_receipt,passed,provider_success,,0.695546,
-futures_global_hist_em,failed,akshare_runtime,Push2RateLimitError,0.828121,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-futures_global_spot_em,passed,provider_success,,27.763263,
-futures_hist_daily_cffex,passed,provider_success,,1.067295,
+futures_fees_info,passed,provider_success,,1.851033,
+futures_foreign_commodity_realtime,passed,provider_success,,3.867886,
+futures_foreign_commodity_subscribe_exchange_symbol,passed,provider_success,,0.626517,
+futures_foreign_detail,passed,provider_success,,0.657595,
+futures_foreign_hist,passed,provider_success,,1.779929,
+futures_gfex_position_rank,passed_empty,provider_success,,6.140085,
+futures_gfex_warehouse_receipt,failed,upstream_transport,HTTPError,5.912924,HTTPError: 522 Server Error: Connection Timeout with Origin Server for url: http://www.gfex.com.cn/u/interfacesWebTdWbillWeeklyQuotes/loadList
+futures_global_hist_em,failed,akshare_runtime,Push2RateLimitError,0.826623,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+futures_global_spot_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+futures_hist_daily_cffex,passed,provider_success,,1.033278,
 futures_hist_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 futures_hist_table_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-futures_hog_core,failed,akshare_runtime,ConnectTimeout,10.249723,"ConnectTimeout: HTTPSConnectionPool(host='xt.yangzhu.vip', port=443): Max retries exceeded with url: /data/getzhujiahitsdata?ptype=1&areano=-1&datetype=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xt.yangzhu.vip', port=443) at 0x7ce246f4aba0>, 'Connection to xt.yangzhu.vip timed out. (connect timeout=10)'))"
-futures_hog_cost,passed,provider_success,,1.486963,
-futures_hog_supply,passed,provider_success,,1.102795,
-futures_hold_pos_sina,passed_empty,provider_success,,0.89782,
-futures_hq_subscribe_exchange_symbol,passed,provider_success,,0.090631,
-futures_index_ccidx,passed,provider_success,,2.679706,
-futures_inventory_99,passed,provider_success,,4.248695,
-futures_inventory_em,passed,provider_success,,0.74391,
-futures_main_sina,passed,provider_success,,1.172782,
-futures_news_shmet,passed,provider_success,,1.420033,
-futures_rule,passed,provider_success,,1.875089,
-futures_settle,passed,provider_success,,0.732346,
-futures_settle_cffex,passed,provider_success,,0.675942,
-futures_settle_czce,passed,provider_success,,2.159007,
-futures_settle_gfex,failed,akshare_runtime,ValueError,17.71096,"ValueError: Length mismatch: Expected axis has 12 elements, new values have 14 elements"
-futures_settle_ine,passed,provider_success,,1.505718,
-futures_settle_shfe,passed,provider_success,,3.313152,
-futures_settlement_price_sgx,passed,provider_success,,2.556639,
-futures_shfe_warehouse_receipt,passed,provider_success,,1.197286,
-futures_spot_price,passed,provider_success,,1.105366,
-futures_spot_price_daily,passed,provider_success,,12.47345,
-futures_spot_price_previous,passed,provider_success,,1.262895,
-futures_spot_stock,passed,provider_success,,1.524257,
-futures_spot_sys,failed,akshare_runtime,AttributeError,0.974075,AttributeError: 'NoneType' object has no attribute 'find_all'
-futures_stock_shfe_js,passed_empty,provider_success,,0.705666,
-futures_symbol_mark,passed,provider_success,,0.654677,
-futures_to_spot_czce,passed,provider_success,,1.882313,
-futures_to_spot_dce,failed,akshare_runtime,ValueError,0.602446,ValueError: No tables found
-futures_to_spot_shfe,failed,upstream_transport,ConnectionError,0.643811,"ConnectionError: HTTPSConnectionPool(host='tsite.shfe.com.cn', port=443): Max retries exceeded with url: /data/instrument/ExchangeDelivery202312.dat (Caused by NameResolutionError(""HTTPSConnection(host='tsite.shfe.com.cn', port=443): Failed to resolve 'tsite.shfe.com.cn' ([Errno -2] Name or service not known)""))"
-futures_warehouse_receipt_czce,passed,provider_success,,4.453786,
-futures_warehouse_receipt_dce,failed,upstream_transport,ConnectionError,0.721034,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-futures_zh_daily_sina,passed,provider_success,,3.147972,
-futures_zh_minute_sina,passed,provider_success,,0.808819,
-futures_zh_realtime,passed,provider_success,,2.048127,
-futures_zh_spot,failed,akshare_runtime,ValueError,1.62957,"ValueError: Length mismatch: Expected axis has 1 elements, new values have 44 elements"
-fx_c_swap_cm,passed,provider_success,,0.351549,
-fx_pair_quote,passed,provider_success,,0.321304,
-fx_quote_baidu,passed_empty,provider_success,,1.240396,
-fx_spot_quote,passed,provider_success,,0.465024,
-fx_swap_quote,passed,provider_success,,0.39466,
-game_hot_rank_taptap,passed,provider_success,,11.957227,
-get_cffex_daily,passed,provider_success,,0.443985,
-get_cffex_rank_table,passed,provider_success,,23.593238,
-get_czce_daily,failed,upstream_response,BadZipFile,1.9469,BadZipFile: File is not a zip file
-get_dce_daily,failed,upstream_response,JSONDecodeError,1.623627,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-get_dce_rank_table,failed,upstream_transport,ConnectionError,5.833242,"ConnectionError: HTTPConnectionPool(host='portal.dce.com.cn', port=80): Max retries exceeded with url: /publicweb/quotesdata/memberDealPosiQuotes.html?memberDealPosiQuotes.variety=c&memberDealPosiQuotes.trade_type=0&year=2023&month=6&day=6&contract.contract_id=all&contract.variety_id=c&contract= (Caused by NameResolutionError(""HTTPConnection(host='portal.dce.com.cn', port=80): Failed to resolve 'portal.dce.com.cn' ([Errno -5] No address associated with hostname)""))"
-get_futures_daily,passed,provider_success,,20.957994,
-get_gfex_daily,passed,provider_success,,0.697726,
-get_ine_daily,passed,provider_success,,2.165626,
-get_proxies,passed_empty,provider_success,,0.369316,
-get_rank_sum,failed,upstream_transport,ConnectionError,0.553141,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-get_rank_sum_daily,failed,upstream_response,BadZipFile,0.564715,BadZipFile: File is not a zip file
-get_rank_table_czce,passed,provider_success,,3.019942,
-get_receipt,passed_empty,provider_success,,0.357906,
-get_roll_yield,failed,upstream_transport,ConnectionError,0.477192,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-get_roll_yield_bar,failed,upstream_response,JSONDecodeError,0.545391,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-get_shfe_daily,passed,provider_success,,1.432479,
-get_shfe_rank_table,passed_empty,provider_success,,1.278079,
-get_timeout,passed,provider_success,,0.081858,
-get_token,passed,provider_success,,0.199501,
+futures_hog_core,passed,provider_success,,5.333851,
+futures_hog_cost,passed,provider_success,,2.157751,
+futures_hog_supply,passed,provider_success,,3.951862,
+futures_hold_pos_sina,passed_empty,provider_success,,1.798997,
+futures_hq_subscribe_exchange_symbol,passed,provider_success,,0.083257,
+futures_index_ccidx,passed,provider_success,,3.016363,
+futures_inventory_99,passed,provider_success,,3.257868,
+futures_inventory_em,passed,provider_success,,0.757432,
+futures_main_sina,passed,provider_success,,1.438982,
+futures_news_shmet,passed,provider_success,,1.920316,
+futures_rule,passed,provider_success,,2.465744,
+futures_settle,passed,provider_success,,1.043763,
+futures_settle_cffex,passed,provider_success,,1.258855,
+futures_settle_czce,passed,provider_success,,3.575449,
+futures_settle_gfex,failed,akshare_runtime,ValueError,8.497974,"ValueError: Length mismatch: Expected axis has 12 elements, new values have 14 elements"
+futures_settle_ine,passed,provider_success,,2.99678,
+futures_settle_shfe,passed,provider_success,,1.197032,
+futures_settlement_price_sgx,passed,provider_success,,2.705844,
+futures_shfe_warehouse_receipt,passed,provider_success,,1.435051,
+futures_spot_price,passed,provider_success,,2.85417,
+futures_spot_price_daily,passed,provider_success,,18.315495,
+futures_spot_price_previous,passed,provider_success,,2.488215,
+futures_spot_stock,passed,provider_success,,1.867053,
+futures_spot_sys,failed,akshare_runtime,AttributeError,4.192837,AttributeError: 'NoneType' object has no attribute 'find_all'
+futures_stock_shfe_js,passed_empty,provider_success,,0.731986,
+futures_symbol_mark,passed,provider_success,,0.961116,
+futures_to_spot_czce,passed,provider_success,,4.355306,
+futures_to_spot_dce,failed,akshare_runtime,ValueError,0.674166,ValueError: No tables found
+futures_to_spot_shfe,failed,upstream_transport,ConnectionError,0.10161,"ConnectionError: HTTPSConnectionPool(host='tsite.shfe.com.cn', port=443): Max retries exceeded with url: /data/instrument/ExchangeDelivery202312.dat (Caused by NameResolutionError(""HTTPSConnection(host='tsite.shfe.com.cn', port=443): Failed to resolve 'tsite.shfe.com.cn' ([Errno -2] Name or service not known)""))"
+futures_warehouse_receipt_czce,passed,provider_success,,4.865269,
+futures_warehouse_receipt_dce,failed,upstream_response,APIError,0.939483,APIError: API Error: 大连商品交易所网站启用了瑞数反爬虫验证，暂时无法通过程序获取仓单日报数据 (Status code: 412)
+futures_zh_daily_sina,passed,provider_success,,2.609415,
+futures_zh_minute_sina,passed,provider_success,,0.803181,
+futures_zh_realtime,passed,provider_success,,2.508913,
+futures_zh_spot,failed,upstream_transport,ConnectionError,3.135666,"ConnectionError: HTTPSConnectionPool(host='hq.sinajs.cn', port=443): Max retries exceeded with url: /rn=17dfb3&list=nf_V2309 (Caused by NewConnectionError(""HTTPSConnection(host='hq.sinajs.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+fx_c_swap_cm,passed,provider_success,,1.274502,
+fx_pair_quote,passed,provider_success,,0.476478,
+fx_quote_baidu,passed_empty,provider_success,,1.709108,
+fx_spot_quote,passed,provider_success,,0.385999,
+fx_swap_quote,passed,provider_success,,0.485188,
+game_hot_rank_taptap,passed,provider_success,,13.297738,
+get_cffex_daily,passed,provider_success,,0.596977,
+get_cffex_rank_table,passed,provider_success,,16.71408,
+get_czce_daily,failed,upstream_response,BadZipFile,4.340031,BadZipFile: File is not a zip file
+get_dce_daily,failed,upstream_response,JSONDecodeError,0.619628,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+get_dce_rank_table,failed,upstream_transport,ConnectionError,9.027016,"ConnectionError: HTTPConnectionPool(host='portal.dce.com.cn', port=80): Max retries exceeded with url: /publicweb/quotesdata/memberDealPosiQuotes.html?memberDealPosiQuotes.variety=c&memberDealPosiQuotes.trade_type=0&year=2023&month=6&day=6&contract.contract_id=all&contract.variety_id=c&contract= (Caused by NameResolutionError(""HTTPConnection(host='portal.dce.com.cn', port=80): Failed to resolve 'portal.dce.com.cn' ([Errno -5] No address associated with hostname)""))"
+get_futures_daily,passed,provider_success,,11.307728,
+get_gfex_daily,passed,provider_success,,1.569525,
+get_ine_daily,passed,provider_success,,3.323023,
+get_proxies,passed_empty,provider_success,,0.067948,
+get_rank_sum,failed,upstream_response,BadZipFile,0.614771,BadZipFile: File is not a zip file
+get_rank_sum_daily,failed,upstream_response,BadZipFile,0.676771,BadZipFile: File is not a zip file
+get_rank_table_czce,passed,provider_success,,5.29126,
+get_receipt,passed_empty,provider_success,,0.098101,
+get_roll_yield,passed_empty,provider_success,,0.080501,
+get_roll_yield_bar,failed,upstream_response,JSONDecodeError,2.228405,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+get_shfe_daily,passed,provider_success,,1.020279,
+get_shfe_rank_table,passed_empty,provider_success,,0.105404,
+get_timeout,passed,provider_success,,0.083494,
+get_token,passed,provider_success,,0.151659,
 get_us_stock_name,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-hf_sp_500,passed,provider_success,,2.974355,
-hurun_rank,failed,akshare_runtime,ConnectTimeout,10.328396,"ConnectTimeout: HTTPSConnectionPool(host='www.hurun.net', port=443): Max retries exceeded with url: /zh-CN/Rank/HsRankDetails?pagetype=rich (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hurun.net', port=443) at 0x7dffb273eba0>, 'Connection to www.hurun.net timed out. (connect timeout=10)'))"
-index_ai_cx,failed,upstream_response,JSONDecodeError,1.350645,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_all_cni,passed,provider_success,,3.524967,
-index_analysis_daily_sw,passed,provider_success,,1.191288,
-index_analysis_monthly_sw,passed,provider_success,,1.016619,
-index_analysis_week_month_sw,passed,provider_success,,1.013917,
-index_analysis_weekly_sw,passed,provider_success,,1.005737,
-index_awpr_cx,failed,upstream_response,JSONDecodeError,1.425212,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_bei_cx,failed,upstream_response,JSONDecodeError,1.155437,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_bi_cx,failed,upstream_response,JSONDecodeError,1.033471,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_bloomberg_billionaires,failed,akshare_runtime,AttributeError,0.270868,AttributeError: 'NoneType' object has no attribute 'find_all'
-index_bloomberg_billionaires_hist,failed,akshare_runtime,IndexError,1.187924,IndexError: list index out of range
-index_cci_cx,failed,upstream_response,JSONDecodeError,0.897812,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_ci_cx,failed,upstream_response,JSONDecodeError,1.03421,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_code_id_map_em,failed,akshare_runtime,Push2RateLimitError,0.8979,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-index_component_sw,passed,provider_success,,0.907967,
-index_csindex_all,passed,provider_success,,12.280404,
-index_dei_cx,failed,upstream_response,JSONDecodeError,1.222686,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_detail_cni,passed,provider_success,,1.828047,
-index_detail_hist_adjust_cni,passed,provider_success,,4.121341,
-index_detail_hist_cni,passed,provider_success,,2.508421,
-index_eri,failed,upstream_transport,ConnectionError,0.607522,"ConnectionError: HTTPSConnectionPool(host='zs.zjpwq.net', port=443): Max retries exceeded with url: /pwq-index-webapi/indexData?cycle=MONTH&regionId=1&structId=1&pageSize=5000&indexId=1&orderBy=stage.publishTime (Caused by NameResolutionError(""HTTPSConnection(host='zs.zjpwq.net', port=443): Failed to resolve 'zs.zjpwq.net' ([Errno -2] Name or service not known)""))"
-index_fi_cx,failed,upstream_response,JSONDecodeError,1.636482,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_global_hist_em,failed,akshare_runtime,Push2RateLimitError,0.862294,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-index_global_hist_sina,failed,akshare_runtime,KeyError,0.080306,KeyError: 'OMX'
-index_global_name_table,passed,provider_success,,0.129113,
-index_global_spot_em,failed,upstream_response,JSONDecodeError,1.463455,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_hist_cni,passed,provider_success,,1.194291,
-index_hist_fund_sw,failed,upstream_transport,SSLError,0.451158,"SSLError: HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /insWechatSw/fundIndex/getFundKChartData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)')))"
-index_hist_sw,passed,provider_success,,2.523647,
-index_hog_spot_price,passed,provider_success,,1.948257,
-index_ii_cx,failed,upstream_response,JSONDecodeError,1.371761,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_inner_quote_sugar_msweet,failed,akshare_runtime,TypeError,2.000842,"TypeError: Invalid value '4045.2' for dtype 'str'. Value should be a string or missing value, got 'float' instead."
-index_kq_fashion,passed,provider_success,,0.886302,
+hf_sp_500,passed,provider_success,,1.274519,
+hurun_rank,failed,upstream_transport,SSLError,0.88685,"SSLError: HTTPSConnectionPool(host='www.hurun.net', port=443): Max retries exceeded with url: /zh-CN/Rank/HsRankDetails?pagetype=rich (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1087)')))"
+index_ai_cx,failed,upstream_response,JSONDecodeError,2.271086,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_all_cni,passed,provider_success,,2.76204,
+index_analysis_daily_sw,passed,provider_success,,1.446204,
+index_analysis_monthly_sw,passed,provider_success,,5.403506,
+index_analysis_week_month_sw,passed,provider_success,,1.314832,
+index_analysis_weekly_sw,passed,provider_success,,1.105888,
+index_awpr_cx,failed,upstream_response,JSONDecodeError,1.627865,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_bei_cx,failed,upstream_response,JSONDecodeError,1.631478,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_bi_cx,failed,upstream_response,JSONDecodeError,1.667472,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_bloomberg_billionaires,failed,akshare_runtime,AttributeError,0.204696,AttributeError: 'NoneType' object has no attribute 'find_all'
+index_bloomberg_billionaires_hist,failed,akshare_runtime,IndexError,0.827977,IndexError: list index out of range
+index_cci_cx,failed,upstream_response,JSONDecodeError,1.62649,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_ci_cx,failed,upstream_response,JSONDecodeError,1.749061,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_code_id_map_em,failed,akshare_runtime,Push2RateLimitError,1.074281,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+index_component_sw,passed,provider_success,,0.834041,
+index_csindex_all,passed,provider_success,,11.357798,
+index_dei_cx,failed,upstream_response,JSONDecodeError,1.713796,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_detail_cni,passed,provider_success,,1.040552,
+index_detail_hist_adjust_cni,passed_empty,provider_success,,3.185836,
+index_detail_hist_cni,passed,provider_success,,3.34054,
+index_eri,failed,upstream_transport,ConnectionError,18.664111,"ConnectionError: HTTPSConnectionPool(host='zs.zjpwq.net', port=443): Max retries exceeded with url: /pwq-index-webapi/indexData?cycle=MONTH&regionId=1&structId=1&pageSize=5000&indexId=1&orderBy=stage.publishTime (Caused by NameResolutionError(""HTTPSConnection(host='zs.zjpwq.net', port=443): Failed to resolve 'zs.zjpwq.net' ([Errno -3] Temporary failure in name resolution)""))"
+index_fi_cx,failed,upstream_response,JSONDecodeError,1.012111,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_global_hist_em,passed,provider_success,,2.298038,
+index_global_hist_sina,failed,akshare_runtime,KeyError,0.081988,KeyError: 'OMX'
+index_global_name_table,passed,provider_success,,0.172261,
+index_global_spot_em,failed,upstream_response,JSONDecodeError,1.064405,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_hist_cni,failed,upstream_transport,ConnectionError,0.485855,"ConnectionError: HTTPConnectionPool(host='hq.cnindex.com.cn', port=80): Max retries exceeded with url: /market/market/getIndexDailyDataWithDataFormat?indexCode=399001&startDate=2023-01-14&endDate=2024-01-14&frequency=day (Caused by NameResolutionError(""HTTPConnection(host='hq.cnindex.com.cn', port=80): Failed to resolve 'hq.cnindex.com.cn' ([Errno -5] No address associated with hostname)""))"
+index_hist_fund_sw,failed,upstream_transport,SSLError,0.674508,"SSLError: HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /insWechatSw/fundIndex/getFundKChartData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1087)')))"
+index_hist_sw,passed,provider_success,,2.600383,
+index_hog_spot_price,passed,provider_success,,1.19722,
+index_ii_cx,failed,upstream_response,JSONDecodeError,1.15911,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_inner_quote_sugar_msweet,failed,akshare_runtime,TypeError,4.153369,"TypeError: Invalid value '4045.2' for dtype 'str'. Value should be a string or missing value, got 'float' instead."
+index_kq_fashion,passed,provider_success,,1.194359,
 index_kq_fz,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-index_li_cx,failed,upstream_response,JSONDecodeError,1.492314,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_min_sw,passed,provider_success,,0.780787,
-index_neaw_cx,failed,upstream_response,JSONDecodeError,1.186697,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_neei_cx,failed,upstream_response,JSONDecodeError,1.441555,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_nei_cx,failed,upstream_response,JSONDecodeError,1.042577,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_news_sentiment_scope,failed,upstream_transport,SSLError,1.563103,"SSLError: HTTPSConnectionPool(host='www.chinascope.com.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)')))"
-index_option_1000index_min_qvix,passed,provider_success,,0.6397,
-index_option_1000index_qvix,passed,provider_success,,22.323951,
-index_option_100etf_min_qvix,failed,akshare_runtime,TypeError,0.751894,TypeError: Invalid value '[45.02 24.69 24.18 27.55 40.46 26.64 26.64 29.31 28.01 28.45 29.74 28.46  29.74 30.57 29.75 45.42 46.62 50.43 41.23 27.58 42.52 41.97 27.12 46.54  40.25 35.91 38.08 37.68 17.71 18.7  19.99 20.61 19.36 21.21 21.21 21.21  22.36 22.91 40.45 51.21 18.03 20.   20.   43.67 40.27 18.71 18.72 19.37  18.72 43.68 18.04 18.72 40.28 48.96 51.4  45.77 40.28 18.05 18.05 18.05  18.73 18.73 18.73 18.05 18.05 40.28 45.78 14.17 17.35 18.06 40.29 43.69  40.29 40.29 47.5  45.78 48.96 47.49 47.49 48.96 14.14 13.22 15.   17.33  15.01 43.68 12.24 13.23 15.82 45.78 18.05 40.29 18.05 40.29 40.29 16.61  18.06 18.06 18.06 19.41 40.29 16.61 36.   13.24 38.9   8.64 42.79 37.66  40.74 46.09 37.86 40.22 58.72 58.75 55.3  31.08 42.67 40.69 37.77 31.36    nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan 18.84  18.84 20.77 19.5  20.77 18.84 39.03 35.24 14.22 30.83 16.69 16.7  33.77  33.77 21.22 18.66 38.44 33.77 20.61 21.81 21.22 21.82 21.82 20.62 20.62  19.99 21.23 21.23 19.99 22.4  23.52 36.6  23.52 21.83 22.41 22.41 23.53  22.41 22.42 23.53 22.42 37.68 22.98 19.54 19.54 19.55 19.55 19.12 21.03  19.12 19.78 40.32 35.91 20.42 21.04 34.31 34.31 19.1  34.31 34.31 34.31  34.31 34.31 19.1  34.31 40.09 40.09 19.77 19.77 45.29 40.09 40.09 34.32  19.78 19.78 21.04 21.04 43.28 45.3  38.56 38.35 37.36 25.45  9.13 33.44   2.49 29.7  37.71 38.97 36.4  31.85 33.68 54.08   nan   nan   nan   nan    nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan]' for dtype 'str'
-index_option_100etf_qvix,passed,provider_success,,7.485798,
-index_option_300etf_min_qvix,passed,provider_success,,0.528832,
-index_option_300etf_qvix,passed,provider_success,,20.199133,
-index_option_300index_min_qvix,passed,provider_success,,0.813994,
-index_option_300index_qvix,passed,provider_success,,22.684042,
-index_option_500etf_min_qvix,passed,provider_success,,0.565189,
-index_option_500etf_qvix,passed,provider_success,,12.276693,
-index_option_50etf_min_qvix,passed,provider_success,,1.059575,
-index_option_50etf_qvix,passed,provider_success,,25.872325,
-index_option_50index_min_qvix,passed,provider_success,,0.589594,
-index_option_50index_qvix,passed,provider_success,,27.510711,
-index_option_cyb_min_qvix,passed,provider_success,,1.030037,
-index_option_cyb_qvix,passed,provider_success,,28.219791,
-index_option_kcb_min_qvix,passed,provider_success,,0.550979,
-index_option_kcb_qvix,passed,provider_success,,13.571467,
-index_outer_quote_sugar_msweet,passed,provider_success,,1.612496,
-index_pmi_com_cx,failed,upstream_response,JSONDecodeError,0.834049,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_pmi_man_cx,failed,upstream_response,JSONDecodeError,1.23148,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_pmi_ser_cx,failed,upstream_response,JSONDecodeError,1.441615,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_price_cflp,passed,provider_success,,2.095,
-index_qli_cx,failed,upstream_response,JSONDecodeError,0.850052,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_realtime_fund_sw,failed,upstream_transport,SSLError,0.570522,"SSLError: HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /insWechatSw/fundIndex/pageList (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)')))"
-index_realtime_sw,passed,provider_success,,5.422982,
-index_si_cx,failed,upstream_response,JSONDecodeError,1.50777,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_stock_cons,passed,provider_success,,1.806061,
-index_stock_cons_csindex,passed,provider_success,,1.825943,
-index_stock_cons_sina,passed,provider_success,,3.931226,
-index_stock_cons_weight_csindex,passed,provider_success,,1.977069,
-index_stock_info,failed,akshare_runtime,ValueError,1.042971,ValueError: No tables found
-index_sugar_msweet,failed,akshare_runtime,TypeError,2.12166,"TypeError: Invalid value '12.88' for dtype 'str'. Value should be a string or missing value, got 'float' instead."
-index_ti_cx,failed,upstream_response,JSONDecodeError,1.357882,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-index_us_stock_sina,passed,provider_success,,1.290548,
-index_volume_cflp,passed,provider_success,,1.073563,
-index_yw,passed,provider_success,,1.327572,
-index_zh_a_hist,failed,akshare_runtime,Push2RateLimitError,0.665459,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-index_zh_a_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.910952,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+index_li_cx,failed,upstream_response,JSONDecodeError,1.620088,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_min_sw,passed,provider_success,,2.518951,
+index_neaw_cx,failed,upstream_response,JSONDecodeError,1.788889,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_neei_cx,failed,upstream_response,JSONDecodeError,1.12223,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_nei_cx,failed,upstream_response,JSONDecodeError,1.570576,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_news_sentiment_scope,failed,upstream_transport,SSLError,2.795927,"SSLError: HTTPSConnectionPool(host='www.chinascope.com.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1087)')))"
+index_option_1000index_min_qvix,passed,provider_success,,0.851492,
+index_option_1000index_qvix,passed,provider_success,,17.956631,
+index_option_100etf_min_qvix,failed,akshare_runtime,TypeError,0.886279,TypeError: Invalid value '[45.02 24.69 24.18 27.55 40.46 26.64 26.64 29.31 28.01 28.45 29.74 28.46  29.74 30.57 29.75 45.42 46.62 50.43 41.23 27.58 42.52 41.97 27.12 46.54  40.25 35.91 38.08 37.68 17.71 18.7  19.99 20.61 19.36 21.21 21.21 21.21  22.36 22.91 40.45 51.21 18.03 20.   20.   43.67 40.27 18.71 18.72 19.37  18.72 43.68 18.04 18.72 40.28 48.96 51.4  45.77 40.28 18.05 18.05 18.05  18.73 18.73 18.73 18.05 18.05 40.28 45.78 14.17 17.35 18.06 40.29 43.69  40.29 40.29 47.5  45.78 48.96 47.49 47.49 48.96 14.14 13.22 15.   17.33  15.01 43.68 12.24 13.23 15.82 45.78 18.05 40.29 18.05 40.29 40.29 16.61  18.06 18.06 18.06 19.41 40.29 16.61 36.   13.24 38.9   8.64 42.79 37.66  40.74 46.09 37.86 40.22 58.72 58.75 55.3  31.08 42.67 40.69 37.77 31.36    nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan 18.84  18.84 20.77 19.5  20.77 18.84 39.03 35.24 14.22 30.83 16.69 16.7  33.77  33.77 21.22 18.66 38.44 33.77 20.61 21.81 21.22 21.82 21.82 20.62 20.62  19.99 21.23 21.23 19.99 22.4  23.52 36.6  23.52 21.83 22.41 22.41 23.53  22.41 22.42 23.53 22.42 37.68 22.98 19.54 19.54 19.55 19.55 19.12 21.03  19.12 19.78 40.32 35.91 20.42 21.04 34.31 34.31 19.1  34.31 34.31 34.31  34.31 34.31 19.1  34.31 40.09 40.09 19.77 19.77 45.29 40.09 40.09 34.32  19.78 19.78 21.04 21.04 43.28 45.3  38.56 38.35 37.36 25.45  9.13 33.44   2.49 29.7  37.71 38.97 36.4  31.85 33.68 54.08   nan   nan   nan   nan    nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan]' for dtype 'str'
+index_option_100etf_qvix,passed,provider_success,,20.35112,
+index_option_300etf_min_qvix,passed,provider_success,,0.776672,
+index_option_300etf_qvix,passed,provider_success,,12.583966,
+index_option_300index_min_qvix,passed,provider_success,,0.69733,
+index_option_300index_qvix,passed,provider_success,,18.761291,
+index_option_500etf_min_qvix,passed,provider_success,,0.83573,
+index_option_500etf_qvix,passed,provider_success,,7.161827,
+index_option_50etf_min_qvix,passed,provider_success,,0.669009,
+index_option_50etf_qvix,passed,provider_success,,17.83546,
+index_option_50index_min_qvix,passed,provider_success,,0.715655,
+index_option_50index_qvix,passed,provider_success,,17.970767,
+index_option_cyb_min_qvix,passed,provider_success,,0.642245,
+index_option_cyb_qvix,passed,provider_success,,17.349855,
+index_option_kcb_min_qvix,passed,provider_success,,0.755564,
+index_option_kcb_qvix,passed,provider_success,,13.835075,
+index_outer_quote_sugar_msweet,passed,provider_success,,2.019818,
+index_pmi_com_cx,failed,upstream_response,JSONDecodeError,1.614802,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_pmi_man_cx,failed,upstream_response,JSONDecodeError,1.748732,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_pmi_ser_cx,failed,upstream_response,JSONDecodeError,1.333815,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_price_cflp,passed,provider_success,,2.560991,
+index_qli_cx,failed,upstream_response,JSONDecodeError,1.127419,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_realtime_fund_sw,passed,provider_success,,2.972283,
+index_realtime_sw,passed,provider_success,,6.130976,
+index_si_cx,failed,upstream_response,JSONDecodeError,1.935897,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_stock_cons,passed,provider_success,,1.5914,
+index_stock_cons_csindex,passed,provider_success,,9.957353,
+index_stock_cons_sina,passed,provider_success,,4.402013,
+index_stock_cons_weight_csindex,passed,provider_success,,8.253656,
+index_stock_info,failed,akshare_runtime,ValueError,1.218274,ValueError: No tables found
+index_sugar_msweet,failed,akshare_runtime,TypeError,2.631237,"TypeError: Invalid value '12.88' for dtype 'str'. Value should be a string or missing value, got 'float' instead."
+index_ti_cx,failed,upstream_response,JSONDecodeError,0.771959,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+index_us_stock_sina,passed,provider_success,,0.637325,
+index_volume_cflp,passed,provider_success,,3.594827,
+index_yw,passed,provider_success,,1.442037,
+index_zh_a_hist,failed,akshare_runtime,Push2RateLimitError,0.762696,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+index_zh_a_hist_min_em,failed,akshare_runtime,Push2RateLimitError,3.212398,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
 interface_info,fixture_required,fixture,,,missing required parameters: name
-list_categories,passed,provider_success,,0.09688,
-macro_australia_bank_rate,passed,provider_success,,1.386094,
-macro_australia_cpi_quarterly,passed,provider_success,,0.912842,
-macro_australia_cpi_yearly,passed,provider_success,,0.741648,
-macro_australia_ppi_quarterly,passed,provider_success,,0.685993,
-macro_australia_retail_rate_monthly,passed,provider_success,,0.985537,
-macro_australia_trade,passed,provider_success,,1.432158,
-macro_australia_unemployment_rate,passed,provider_success,,1.377297,
-macro_bank_australia_interest_rate,passed,provider_success,,19.559478,
-macro_bank_brazil_interest_rate,passed,provider_success,,5.993607,
-macro_bank_china_interest_rate,passed,provider_success,,7.689798,
-macro_bank_english_interest_rate,passed,provider_success,,23.634606,
-macro_bank_euro_interest_rate,passed,provider_success,,10.586951,
-macro_bank_india_interest_rate,passed,provider_success,,8.306221,
-macro_bank_japan_interest_rate,passed,provider_success,,7.35071,
-macro_bank_newzealand_interest_rate,passed,provider_success,,9.371873,
-macro_bank_russia_interest_rate,passed,provider_success,,9.051807,
-macro_bank_switzerland_interest_rate,passed,provider_success,,3.231411,
-macro_bank_usa_interest_rate,passed,provider_success,,10.085431,
-macro_canada_bank_rate,passed,provider_success,,1.80173,
-macro_canada_core_cpi_monthly,passed,provider_success,,0.812624,
-macro_canada_core_cpi_yearly,passed,provider_success,,1.293819,
-macro_canada_cpi_monthly,passed,provider_success,,1.371662,
-macro_canada_cpi_yearly,passed,provider_success,,1.382921,
-macro_canada_gdp_monthly,passed,provider_success,,0.90208,
-macro_canada_new_house_rate,passed,provider_success,,1.061014,
-macro_canada_retail_rate_monthly,passed,provider_success,,0.948732,
-macro_canada_trade,passed,provider_success,,1.100883,
-macro_canada_unemployment_rate,passed,provider_success,,0.848439,
-macro_china_agricultural_index,passed,provider_success,,12.051586,
-macro_china_agricultural_product,passed,provider_success,,22.245753,
-macro_china_au_report,passed,provider_success,,5.529451,
-macro_china_bank_financing,passed,provider_success,,0.760027,
-macro_china_bdti_index,passed,provider_success,,16.48367,
-macro_china_bond_public,failed,akshare_runtime,KeyError,1.289209,KeyError: 'data'
-macro_china_bsi_index,passed,provider_success,,17.373757,
-macro_china_central_bank_balance,passed,provider_success,,2.510753,
-macro_china_commodity_price_index,passed,provider_success,,13.010506,
-macro_china_construction_index,passed,provider_success,,10.90714,
-macro_china_construction_price_index,passed,provider_success,,12.712633,
-macro_china_consumer_goods_retail,passed,provider_success,,0.824974,
-macro_china_cpi,passed,provider_success,,0.921142,
-macro_china_cpi_monthly,passed,provider_success,,11.553928,
-macro_china_cpi_yearly,passed,provider_success,,16.549298,
-macro_china_cx_pmi_yearly,passed,provider_success,,8.638808,
-macro_china_cx_services_pmi_yearly,passed,provider_success,,6.505717,
-macro_china_czsr,passed,provider_success,,1.101116,
-macro_china_daily_energy,passed,provider_success,,0.525469,
-macro_china_energy_index,passed,provider_success,,11.155825,
-macro_china_enterprise_boom_index,passed,provider_success,,1.019287,
-macro_china_exports_yoy,passed,provider_success,,17.145404,
-macro_china_fdi,passed,provider_success,,1.500855,
-macro_china_foreign_exchange_gold,passed,provider_success,,0.789653,
-macro_china_freight_index,passed,provider_success,,2.828974,
-macro_china_fx_gold,passed,provider_success,,0.977934,
-macro_china_fx_reserves_yearly,passed,provider_success,,5.400323,
-macro_china_gdp,passed,provider_success,,0.680786,
-macro_china_gdp_yearly,passed,provider_success,,3.234554,
-macro_china_gdzctz,passed,provider_success,,0.787142,
-macro_china_gyzjz,passed,provider_success,,1.12748,
-macro_china_hgjck,passed,provider_success,,0.783415,
-macro_china_hk_building_amount,passed,provider_success,,0.904204,
-macro_china_hk_building_volume,passed,provider_success,,1.216791,
-macro_china_hk_cpi,passed,provider_success,,0.909925,
-macro_china_hk_cpi_ratio,passed,provider_success,,0.82841,
-macro_china_hk_gbp,passed,provider_success,,0.81387,
-macro_china_hk_gbp_ratio,passed,provider_success,,0.910576,
-macro_china_hk_market_info,passed,provider_success,,0.967918,
-macro_china_hk_ppi,passed,provider_success,,1.12783,
-macro_china_hk_rate_of_unemployment,passed,provider_success,,0.99576,
-macro_china_hk_trade_diff_ratio,passed,provider_success,,1.021308,
-macro_china_imports_yoy,passed,provider_success,,15.536531,
-macro_china_industrial_production_yoy,passed,provider_success,,15.318754,
-macro_china_insurance,passed,provider_success,,10.986427,
-macro_china_insurance_income,passed,provider_success,,1.186144,
-macro_china_international_tourism_fx,passed,provider_success,,1.65346,
-macro_china_lpi_index,passed,provider_success,,1.649433,
-macro_china_lpr,passed,provider_success,,5.347591,
-macro_china_m2_yearly,passed,provider_success,,12.615248,
-macro_china_market_margin_sh,passed,provider_success,,0.933636,
-macro_china_market_margin_sz,passed,provider_success,,1.111459,
-macro_china_mobile_number,passed,provider_success,,0.817198,
-macro_china_money_supply,passed,provider_success,,1.346653,
-macro_china_national_tax_receipts,passed,provider_success,,0.782914,
-macro_china_nbs_nation,passed,provider_success,,4.155692,
-macro_china_nbs_region,passed,provider_success,,6.137591,
-macro_china_new_financial_credit,passed,provider_success,,1.45896,
-macro_china_new_house_price,passed,provider_success,,1.104663,
-macro_china_non_man_pmi,passed,provider_success,,9.224434,
-macro_china_passenger_load_factor,passed,provider_success,,1.302964,
-macro_china_pmi,passed,provider_success,,0.927944,
-macro_china_pmi_yearly,passed,provider_success,,11.070333,
-macro_china_postal_telecommunicational,passed,provider_success,,16.245381,
-macro_china_ppi,passed,provider_success,,0.768187,
-macro_china_ppi_yearly,passed,provider_success,,11.910761,
-macro_china_qyspjg,passed,provider_success,,1.36713,
-macro_china_real_estate,passed,provider_success,,2.530508,
-macro_china_reserve_requirement_ratio,passed,provider_success,,0.701553,
-macro_china_retail_price_index,passed,provider_success,,5.027147,
-macro_china_rmb,passed,provider_success,,0.839946,
-macro_china_shibor_all,passed,provider_success,,1.121214,
-macro_china_shrzgm,passed,provider_success,,2.538468,
-macro_china_society_electricity,passed,provider_success,,1.45083,
+list_categories,passed,provider_success,,0.285155,
+macro_australia_bank_rate,passed,provider_success,,1.308585,
+macro_australia_cpi_quarterly,passed,provider_success,,0.684352,
+macro_australia_cpi_yearly,passed,provider_success,,0.704921,
+macro_australia_ppi_quarterly,passed,provider_success,,0.910382,
+macro_australia_retail_rate_monthly,passed,provider_success,,5.926949,
+macro_australia_trade,passed,provider_success,,0.905686,
+macro_australia_unemployment_rate,passed,provider_success,,0.903165,
+macro_bank_australia_interest_rate,passed,provider_success,,21.663021,
+macro_bank_brazil_interest_rate,passed,provider_success,,5.848934,
+macro_bank_china_interest_rate,passed,provider_success,,9.533141,
+macro_bank_english_interest_rate,passed,provider_success,,25.176473,
+macro_bank_euro_interest_rate,passed,provider_success,,11.584822,
+macro_bank_india_interest_rate,passed,provider_success,,8.525248,
+macro_bank_japan_interest_rate,passed,provider_success,,9.529683,
+macro_bank_newzealand_interest_rate,passed,provider_success,,9.794618,
+macro_bank_russia_interest_rate,passed,provider_success,,9.920538,
+macro_bank_switzerland_interest_rate,passed,provider_success,,3.232667,
+macro_bank_usa_interest_rate,passed,provider_success,,12.746842,
+macro_canada_bank_rate,passed,provider_success,,0.77096,
+macro_canada_core_cpi_monthly,passed,provider_success,,2.057889,
+macro_canada_core_cpi_yearly,passed,provider_success,,1.596916,
+macro_canada_cpi_monthly,passed,provider_success,,0.87847,
+macro_canada_cpi_yearly,passed,provider_success,,4.945381,
+macro_canada_gdp_monthly,passed,provider_success,,0.978506,
+macro_canada_new_house_rate,passed,provider_success,,1.667926,
+macro_canada_retail_rate_monthly,passed,provider_success,,0.564271,
+macro_canada_trade,passed,provider_success,,0.987199,
+macro_canada_unemployment_rate,passed,provider_success,,0.873192,
+macro_china_agricultural_index,passed,provider_success,,13.473532,
+macro_china_agricultural_product,passed,provider_success,,13.79164,
+macro_china_au_report,passed,provider_success,,5.482096,
+macro_china_bank_financing,passed,provider_success,,1.244029,
+macro_china_bdti_index,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+macro_china_bond_public,failed,akshare_runtime,KeyError,0.599722,KeyError: 'data'
+macro_china_bsi_index,passed,provider_success,,15.954069,
+macro_china_central_bank_balance,passed,provider_success,,1.93065,
+macro_china_commodity_price_index,passed,provider_success,,17.397278,
+macro_china_construction_index,passed,provider_success,,10.471225,
+macro_china_construction_price_index,passed,provider_success,,12.83236,
+macro_china_consumer_goods_retail,passed,provider_success,,0.997384,
+macro_china_cpi,passed,provider_success,,1.104012,
+macro_china_cpi_monthly,passed,provider_success,,15.110679,
+macro_china_cpi_yearly,passed,provider_success,,18.788994,
+macro_china_cx_pmi_yearly,passed,provider_success,,9.354061,
+macro_china_cx_services_pmi_yearly,passed,provider_success,,6.525043,
+macro_china_czsr,passed,provider_success,,0.672372,
+macro_china_daily_energy,passed,provider_success,,0.490243,
+macro_china_energy_index,passed,provider_success,,13.604179,
+macro_china_enterprise_boom_index,passed,provider_success,,1.121796,
+macro_china_exports_yoy,passed,provider_success,,22.354428,
+macro_china_fdi,passed,provider_success,,0.98298,
+macro_china_foreign_exchange_gold,passed,provider_success,,1.009927,
+macro_china_freight_index,passed,provider_success,,1.713947,
+macro_china_fx_gold,passed,provider_success,,0.847949,
+macro_china_fx_reserves_yearly,passed,provider_success,,6.069327,
+macro_china_gdp,passed,provider_success,,0.667111,
+macro_china_gdp_yearly,passed,provider_success,,3.565329,
+macro_china_gdzctz,passed,provider_success,,0.684538,
+macro_china_gyzjz,passed,provider_success,,0.690309,
+macro_china_hgjck,passed,provider_success,,0.88529,
+macro_china_hk_building_amount,passed,provider_success,,2.485113,
+macro_china_hk_building_volume,passed,provider_success,,0.771582,
+macro_china_hk_cpi,passed,provider_success,,0.680403,
+macro_china_hk_cpi_ratio,passed,provider_success,,0.995232,
+macro_china_hk_gbp,passed,provider_success,,0.752241,
+macro_china_hk_gbp_ratio,passed,provider_success,,1.233012,
+macro_china_hk_market_info,passed,provider_success,,1.194761,
+macro_china_hk_ppi,passed,provider_success,,0.668818,
+macro_china_hk_rate_of_unemployment,passed,provider_success,,1.324606,
+macro_china_hk_trade_diff_ratio,passed,provider_success,,0.743914,
+macro_china_imports_yoy,passed,provider_success,,15.826735,
+macro_china_industrial_production_yoy,passed,provider_success,,16.748696,
+macro_china_insurance,passed,provider_success,,9.971974,
+macro_china_insurance_income,passed,provider_success,,1.659546,
+macro_china_international_tourism_fx,passed,provider_success,,2.339703,
+macro_china_lpi_index,passed,provider_success,,1.536853,
+macro_china_lpr,passed,provider_success,,4.23051,
+macro_china_m2_yearly,passed,provider_success,,16.083801,
+macro_china_market_margin_sh,passed,provider_success,,1.303554,
+macro_china_market_margin_sz,passed,provider_success,,1.441909,
+macro_china_mobile_number,passed,provider_success,,0.85867,
+macro_china_money_supply,passed,provider_success,,0.996843,
+macro_china_national_tax_receipts,passed,provider_success,,0.428955,
+macro_china_nbs_nation,passed,provider_success,,6.394558,
+macro_china_nbs_region,passed,provider_success,,7.621036,
+macro_china_new_financial_credit,passed,provider_success,,0.890918,
+macro_china_new_house_price,passed,provider_success,,1.222904,
+macro_china_non_man_pmi,passed,provider_success,,10.01227,
+macro_china_passenger_load_factor,passed,provider_success,,6.241707,
+macro_china_pmi,passed,provider_success,,0.554362,
+macro_china_pmi_yearly,passed,provider_success,,10.69004,
+macro_china_postal_telecommunicational,passed,provider_success,,14.246532,
+macro_china_ppi,passed,provider_success,,0.779909,
+macro_china_ppi_yearly,passed,provider_success,,15.447891,
+macro_china_qyspjg,passed,provider_success,,1.026373,
+macro_china_real_estate,passed,provider_success,,2.747867,
+macro_china_reserve_requirement_ratio,passed,provider_success,,0.814706,
+macro_china_retail_price_index,passed,provider_success,,5.262419,
+macro_china_rmb,passed,provider_success,,2.434072,
+macro_china_shibor_all,passed,provider_success,,0.994957,
+macro_china_shrzgm,passed,provider_success,,1.457762,
+macro_china_society_electricity,passed,provider_success,,1.696755,
 macro_china_society_traffic_volume,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-macro_china_stock_market_cap,passed,provider_success,,1.016469,
-macro_china_supply_of_money,passed,provider_success,,1.096902,
-macro_china_swap_rate,failed,akshare_runtime,ValueError,0.814638,"ValueError: Length mismatch: Expected axis has 0 elements, new values have 17 elements"
-macro_china_trade_balance,passed,provider_success,,22.256945,
-macro_china_urban_unemployment,passed,provider_success,,2.528055,
-macro_china_vegetable_basket,passed,provider_success,,16.043479,
-macro_china_wbck,passed,provider_success,,1.212651,
-macro_china_whxd,passed,provider_success,,1.048774,
-macro_china_xfzxx,passed,provider_success,,0.953804,
-macro_china_yw_electronic_index,passed,provider_success,,5.20291,
-macro_cnbs,passed,provider_success,,1.192783,
+macro_china_stock_market_cap,passed,provider_success,,1.191427,
+macro_china_supply_of_money,passed,provider_success,,1.100771,
+macro_china_swap_rate,failed,akshare_runtime,ValueError,3.378975,"ValueError: Length mismatch: Expected axis has 0 elements, new values have 17 elements"
+macro_china_trade_balance,passed,provider_success,,22.596052,
+macro_china_urban_unemployment,passed,provider_success,,2.154594,
+macro_china_vegetable_basket,passed,provider_success,,17.099807,
+macro_china_wbck,passed,provider_success,,0.71565,
+macro_china_whxd,passed,provider_success,,0.731664,
+macro_china_xfzxx,passed,provider_success,,1.436499,
+macro_china_yw_electronic_index,passed,provider_success,,5.526804,
+macro_cnbs,passed,provider_success,,3.854685,
 macro_cons_gold,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 macro_cons_opec_month,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 macro_cons_silver,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-macro_euro_cpi_mom,passed,provider_success,,15.467623,
-macro_euro_cpi_yoy,passed,provider_success,,23.58085,
-macro_euro_current_account_mom,passed,provider_success,,8.304838,
-macro_euro_employment_change_qoq,passed,provider_success,,3.898813,
-macro_euro_gdp_yoy,passed,provider_success,,15.511496,
-macro_euro_industrial_production_mom,passed,provider_success,,14.391429,
-macro_euro_lme_holding,passed,provider_success,,1.095506,
-macro_euro_lme_stock,passed,provider_success,,1.675754,
-macro_euro_manufacturing_pmi,passed,provider_success,,13.652902,
-macro_euro_ppi_mom,passed,provider_success,,20.509611,
-macro_euro_retail_sales_mom,passed,provider_success,,11.922612,
-macro_euro_sentix_investor_confidence,passed,provider_success,,9.549145,
-macro_euro_services_pmi,passed,provider_success,,13.645228,
-macro_euro_trade_balance,passed,provider_success,,11.220932,
-macro_euro_unemployment_rate_mom,passed,provider_success,,12.37864,
-macro_euro_zew_economic_sentiment,passed,provider_success,,7.649848,
-macro_fx_sentiment,failed,akshare_runtime,KeyError,0.743046,KeyError: 'data'
-macro_germany_cpi_monthly,passed,provider_success,,0.984144,
-macro_germany_cpi_yearly,passed,provider_success,,0.816339,
-macro_germany_gdp,passed,provider_success,,0.768755,
-macro_germany_ifo,passed,provider_success,,0.974836,
-macro_germany_retail_sale_monthly,passed,provider_success,,2.384442,
-macro_germany_retail_sale_yearly,passed,provider_success,,0.707574,
-macro_germany_trade_adjusted,passed,provider_success,,0.952545,
-macro_germany_zew,passed,provider_success,,1.221898,
+macro_euro_cpi_mom,passed,provider_success,,19.999969,
+macro_euro_cpi_yoy,passed,provider_success,,24.936973,
+macro_euro_current_account_mom,passed,provider_success,,9.329033,
+macro_euro_employment_change_qoq,passed,provider_success,,3.861943,
+macro_euro_gdp_yoy,passed,provider_success,,19.964564,
+macro_euro_industrial_production_mom,passed,provider_success,,17.391428,
+macro_euro_lme_holding,passed,provider_success,,1.316752,
+macro_euro_lme_stock,passed,provider_success,,2.052029,
+macro_euro_manufacturing_pmi,passed,provider_success,,17.768317,
+macro_euro_ppi_mom,passed,provider_success,,21.14937,
+macro_euro_retail_sales_mom,passed,provider_success,,13.099586,
+macro_euro_sentix_investor_confidence,passed,provider_success,,9.590748,
+macro_euro_services_pmi,passed,provider_success,,17.699476,
+macro_euro_trade_balance,passed,provider_success,,13.616733,
+macro_euro_unemployment_rate_mom,passed,provider_success,,13.80582,
+macro_euro_zew_economic_sentiment,passed,provider_success,,7.712577,
+macro_fx_sentiment,failed,akshare_runtime,KeyError,0.829279,KeyError: 'data'
+macro_germany_cpi_monthly,passed,provider_success,,1.348198,
+macro_germany_cpi_yearly,passed,provider_success,,1.423156,
+macro_germany_gdp,passed,provider_success,,1.120109,
+macro_germany_ifo,passed,provider_success,,0.747892,
+macro_germany_retail_sale_monthly,passed,provider_success,,0.809023,
+macro_germany_retail_sale_yearly,passed,provider_success,,1.929888,
+macro_germany_trade_adjusted,passed,provider_success,,0.978343,
+macro_germany_zew,passed,provider_success,,0.93666,
 macro_global_sox_index,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-macro_info_ws,passed,provider_success,,1.541869,
-macro_japan_bank_rate,passed,provider_success,,1.289514,
-macro_japan_core_cpi_yearly,passed,provider_success,,1.220496,
-macro_japan_cpi_yearly,passed,provider_success,,0.967205,
-macro_japan_head_indicator,passed,provider_success,,1.233638,
-macro_japan_unemployment_rate,passed,provider_success,,0.915537,
-macro_rmb_deposit,passed,provider_success,,1.128789,
-macro_rmb_loan,passed,provider_success,,1.594865,
-macro_shipping_bci,passed,provider_success,,17.218073,
-macro_shipping_bcti,passed,provider_success,,18.292137,
-macro_shipping_bdi,passed,provider_success,,26.580153,
-macro_shipping_bpi,passed,provider_success,,20.826989,
-macro_stock_finance,passed,provider_success,,2.308035,
-macro_swiss_cpi_yearly,passed,provider_success,,0.65705,
-macro_swiss_gbd_bank_rate,passed,provider_success,,0.93141,
-macro_swiss_gbd_yearly,passed,provider_success,,0.780946,
-macro_swiss_gdp_quarterly,passed,provider_success,,0.774901,
-macro_swiss_svme,passed,provider_success,,1.741323,
-macro_swiss_trade,passed,provider_success,,0.927498,
-macro_uk_bank_rate,passed,provider_success,,0.926923,
-macro_uk_core_cpi_monthly,passed,provider_success,,1.008681,
-macro_uk_core_cpi_yearly,passed,provider_success,,1.275887,
-macro_uk_cpi_monthly,passed,provider_success,,1.801579,
-macro_uk_cpi_yearly,passed,provider_success,,2.068452,
-macro_uk_gdp_quarterly,passed,provider_success,,0.589396,
-macro_uk_gdp_yearly,passed,provider_success,,0.537514,
-macro_uk_halifax_monthly,passed,provider_success,,2.098681,
-macro_uk_halifax_yearly,passed,provider_success,,0.968685,
-macro_uk_retail_monthly,passed,provider_success,,0.887426,
-macro_uk_retail_yearly,passed,provider_success,,0.90731,
-macro_uk_rightmove_monthly,passed,provider_success,,0.960588,
-macro_uk_rightmove_yearly,passed,provider_success,,1.346466,
-macro_uk_trade,passed,provider_success,,0.940162,
-macro_uk_unemployment_rate,passed,provider_success,,0.877838,
-macro_usa_adp_employment,passed,provider_success,,9.661219,
-macro_usa_api_crude_stock,passed,provider_success,,24.464175,
-macro_usa_building_permits,passed,provider_success,,12.898051,
-macro_usa_business_inventories,passed,provider_success,,13.875478,
-macro_usa_cb_consumer_confidence,passed,provider_success,,20.746097,
-macro_usa_cftc_c_holding,passed,provider_success,,1.765964,
-macro_usa_cftc_merchant_currency_holding,passed,provider_success,,1.728055,
-macro_usa_cftc_merchant_goods_holding,passed,provider_success,,2.474588,
-macro_usa_cftc_nc_holding,passed,provider_success,,2.485324,
-macro_usa_cme_merchant_goods_holding,passed,provider_success,,2.717174,
-macro_usa_core_cpi_monthly,passed,provider_success,,26.671776,
-macro_usa_core_pce_price,passed,provider_success,,22.010795,
-macro_usa_core_ppi,passed,provider_success,,7.138316,
-macro_usa_cpi_monthly,passed,provider_success,,25.212971,
-macro_usa_cpi_yoy,passed,provider_success,,0.810807,
-macro_usa_crude_inner,passed,provider_success,,0.793174,
-macro_usa_current_account,passed,provider_success,,3.112898,
-macro_usa_durable_goods_orders,passed,provider_success,,8.415112,
+macro_info_ws,passed,provider_success,,0.820878,
+macro_japan_bank_rate,passed,provider_success,,1.643538,
+macro_japan_core_cpi_yearly,passed,provider_success,,0.732873,
+macro_japan_cpi_yearly,passed,provider_success,,0.805487,
+macro_japan_head_indicator,passed,provider_success,,0.980916,
+macro_japan_unemployment_rate,passed,provider_success,,1.348034,
+macro_rmb_deposit,passed,provider_success,,1.955354,
+macro_rmb_loan,passed,provider_success,,1.598266,
+macro_shipping_bci,passed,provider_success,,18.511958,
+macro_shipping_bcti,passed,provider_success,,17.639924,
+macro_shipping_bdi,passed,provider_success,,22.959265,
+macro_shipping_bpi,passed,provider_success,,17.547472,
+macro_stock_finance,passed,provider_success,,1.678089,
+macro_swiss_cpi_yearly,passed,provider_success,,0.572056,
+macro_swiss_gbd_bank_rate,passed,provider_success,,0.712926,
+macro_swiss_gbd_yearly,passed,provider_success,,0.727759,
+macro_swiss_gdp_quarterly,passed,provider_success,,0.733665,
+macro_swiss_svme,passed,provider_success,,1.103182,
+macro_swiss_trade,passed,provider_success,,0.695052,
+macro_uk_bank_rate,passed,provider_success,,0.894437,
+macro_uk_core_cpi_monthly,passed,provider_success,,1.156472,
+macro_uk_core_cpi_yearly,passed,provider_success,,1.301566,
+macro_uk_cpi_monthly,passed,provider_success,,1.210602,
+macro_uk_cpi_yearly,passed,provider_success,,0.958297,
+macro_uk_gdp_quarterly,passed,provider_success,,0.753203,
+macro_uk_gdp_yearly,passed,provider_success,,0.511029,
+macro_uk_halifax_monthly,passed,provider_success,,0.77425,
+macro_uk_halifax_yearly,passed,provider_success,,1.17079,
+macro_uk_retail_monthly,passed,provider_success,,1.519647,
+macro_uk_retail_yearly,passed,provider_success,,1.179365,
+macro_uk_rightmove_monthly,passed,provider_success,,0.786717,
+macro_uk_rightmove_yearly,passed,provider_success,,1.011579,
+macro_uk_trade,passed,provider_success,,1.1991,
+macro_uk_unemployment_rate,passed,provider_success,,1.431309,
+macro_usa_adp_employment,passed,provider_success,,12.388886,
+macro_usa_api_crude_stock,passed,provider_success,,27.971608,
+macro_usa_building_permits,passed,provider_success,,10.714057,
+macro_usa_business_inventories,passed,provider_success,,14.013244,
+macro_usa_cb_consumer_confidence,passed,provider_success,,26.961125,
+macro_usa_cftc_c_holding,passed,provider_success,,2.4025,
+macro_usa_cftc_merchant_currency_holding,passed,provider_success,,2.225065,
+macro_usa_cftc_merchant_goods_holding,passed,provider_success,,2.324297,
+macro_usa_cftc_nc_holding,passed,provider_success,,1.650616,
+macro_usa_cme_merchant_goods_holding,passed,provider_success,,2.623552,
+macro_usa_core_cpi_monthly,passed,provider_success,,26.439814,
+macro_usa_core_pce_price,passed,provider_success,,22.170831,
+macro_usa_core_ppi,passed,provider_success,,9.230991,
+macro_usa_cpi_monthly,passed,provider_success,,26.302111,
+macro_usa_cpi_yoy,passed,provider_success,,0.940715,
+macro_usa_crude_inner,passed,provider_success,,0.980016,
+macro_usa_current_account,passed,provider_success,,3.892899,
+macro_usa_durable_goods_orders,passed,provider_success,,9.793713,
 macro_usa_eia_crude_rate,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-macro_usa_exist_home_sales,passed,provider_success,,21.977427,
-macro_usa_export_price,passed,provider_success,,14.256207,
-macro_usa_factory_orders,passed,provider_success,,15.388346,
-macro_usa_gdp_monthly,passed,provider_success,,8.457843,
-macro_usa_house_price_index,passed,provider_success,,14.038452,
-macro_usa_house_starts,passed,provider_success,,20.508683,
-macro_usa_import_price,passed,provider_success,,15.143408,
-macro_usa_industrial_production,passed,provider_success,,26.857697,
+macro_usa_exist_home_sales,passed,provider_success,,22.072056,
+macro_usa_export_price,passed,provider_success,,18.445826,
+macro_usa_factory_orders,passed,provider_success,,16.598522,
+macro_usa_gdp_monthly,passed,provider_success,,9.158614,
+macro_usa_house_price_index,passed,provider_success,,13.959656,
+macro_usa_house_starts,passed,provider_success,,26.892041,
+macro_usa_import_price,passed,provider_success,,18.312577,
+macro_usa_industrial_production,passed,provider_success,,26.553767,
 macro_usa_initial_jobless,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-macro_usa_ism_non_pmi,passed,provider_success,,11.225841,
-macro_usa_ism_pmi,passed,provider_success,,25.007385,
-macro_usa_job_cuts,passed,provider_success,,14.758581,
-macro_usa_lmci,passed,provider_success,,1.981092,
-macro_usa_michigan_consumer_sentiment,passed,provider_success,,24.860821,
-macro_usa_nahb_house_market_index,passed,provider_success,,18.409174,
-macro_usa_new_home_sales,passed,provider_success,,25.000246,
-macro_usa_nfib_small_business,passed,provider_success,,17.489488,
-macro_usa_non_farm,passed,provider_success,,20.700391,
-macro_usa_pending_home_sales,passed,provider_success,,11.655584,
-macro_usa_personal_spending,passed,provider_success,,24.575758,
-macro_usa_phs,passed,provider_success,,1.334335,
-macro_usa_pmi,passed,provider_success,,9.985906,
-macro_usa_ppi,passed,provider_success,,8.620319,
-macro_usa_real_consumer_spending,passed,provider_success,,8.130821,
-macro_usa_retail_sales,passed,provider_success,,13.867309,
-macro_usa_rig_count,passed,provider_success,,0.790117,
-macro_usa_services_pmi,passed,provider_success,,11.451234,
-macro_usa_spcs20,passed,provider_success,,12.105504,
-macro_usa_trade_balance,passed,provider_success,,22.535391,
-macro_usa_unemployment_rate,passed,provider_success,,21.294993,
-match_main_contract,passed,provider_success,,4.210643,
-migration_area_baidu,failed,akshare_runtime,KeyError,1.791947,KeyError: 'value'
-migration_scale_baidu,passed,provider_success,,3.049418,
-movie_boxoffice_cinema_daily,failed,upstream_response,APIError,1.300437,APIError: API Error: 没有权限 (Status code: -1)
-movie_boxoffice_cinema_weekly,failed,upstream_response,APIError,0.084301,"APIError: API Error: movie_boxoffice_cinema_weekly 上游艺恩公开周榜接口当前需要权限或直接返回系统错误, 暂无法匿名获取 (Status code: -1)"
-movie_boxoffice_daily,failed,upstream_response,APIError,1.204328,APIError: API Error: 没有权限 (Status code: -1)
-movie_boxoffice_monthly,passed,provider_success,,1.683342,
-movie_boxoffice_realtime,passed,provider_success,,6.16031,
-movie_boxoffice_weekly,failed,upstream_response,APIError,0.092352,"APIError: API Error: movie_boxoffice_weekly 上游艺恩公开周榜接口当前需要权限或直接返回系统错误, 暂无法匿名获取 (Status code: -1)"
-movie_boxoffice_yearly,passed,provider_success,,4.944356,
-movie_boxoffice_yearly_first_week,passed,provider_success,,5.860732,
-news_cctv,passed,provider_success,,2.752393,
-news_economic_baidu,passed,provider_success,,2.757254,
-news_report_time_baidu,passed,provider_success,,3.592679,
-news_trade_notify_dividend_baidu,passed,provider_success,,5.079083,
-news_trade_notify_suspend_baidu,passed,provider_success,,2.56558,
-nlp_answer,passed,provider_success,,7.519273,
-online_value_artist,failed,upstream_response,JSONDecodeError,1.305495,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-option_cffex_hs300_daily_sina,passed,provider_success,,0.992436,
-option_cffex_hs300_list_sina,passed,provider_success,,1.073873,
-option_cffex_hs300_spot_sina,passed,provider_success,,1.240389,
-option_cffex_sz50_daily_sina,passed,provider_success,,1.002054,
-option_cffex_sz50_list_sina,passed,provider_success,,0.827104,
-option_cffex_sz50_spot_sina,passed,provider_success,,1.527991,
-option_cffex_zz1000_daily_sina,passed,provider_success,,1.593894,
-option_cffex_zz1000_list_sina,passed,provider_success,,1.966633,
-option_cffex_zz1000_spot_sina,passed,provider_success,,1.272511,
-option_comm_info,passed,provider_success,,4.251757,
-option_comm_symbol,passed,provider_success,,0.948615,
-option_commodity_contract_sina,passed,provider_success,,1.773558,
-option_commodity_contract_table_sina,passed,provider_success,,1.489631,
-option_commodity_hist_sina,passed,provider_success,,0.650358,
-option_contract_info_ctp,passed,provider_success,,6.88997,
-option_current_day_sse,passed,provider_success,,2.17352,
-option_current_day_szse,passed,provider_success,,3.328682,
-option_current_em,failed,akshare_runtime,Push2RateLimitError,1.13986,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-option_daily_stats_sse,passed,provider_success,,1.074657,
-option_daily_stats_szse,failed,upstream_transport,ConnectionError,1.806125,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-option_finance_board,passed,provider_success,,10.587505,
-option_finance_minute_sina,passed,provider_success,,0.799093,
-option_finance_sse_underlying,failed,akshare_runtime,TypeError,0.845973,TypeError: Invalid value '2026-12-15 16:29:00' for dtype 'float64'
-option_hist_czce,passed,provider_success,,2.555252,
-option_hist_dce,failed,upstream_response,JSONDecodeError,1.115519,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-option_hist_gfex,failed,akshare_runtime,KeyError,9.366727,"KeyError: ""['隐含波动率'] not in index"""
-option_hist_shfe,passed,provider_success,,9.250636,
-option_hist_yearly_czce,passed,provider_success,,7.411921,
-option_lhb_em,passed,provider_success,,0.502053,
-option_margin,passed,provider_success,,2.515541,
-option_margin_symbol,passed,provider_success,,1.267242,
-option_minute_em,failed,akshare_runtime,Push2RateLimitError,1.30077,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-option_premium_analysis_em,failed,upstream_transport,HTTPError,6.938344,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f250&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fields=f1%2Cf2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf161%2Cf250%2Cf330%2Cf331%2Cf332%2Cf333%2Cf334%2Cf335%2Cf337%2Cf301%2Cf152&fs=m%3A10
-option_risk_analysis_em,failed,upstream_transport,HTTPError,7.665357,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f12&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fields=f1%2Cf2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf302%2Cf303%2Cf325%2Cf326%2Cf327%2Cf329%2Cf328%2Cf301%2Cf152%2Cf154&fs=m%3A10
-option_risk_indicator_sse,passed,provider_success,,1.004537,
-option_sse_codes_sina,failed,akshare_runtime,ValueError,1.432952,"ValueError: Length mismatch: Expected axis has 1 elements, new values have 2 elements"
-option_sse_daily_sina,passed,provider_success,,0.689129,
-option_sse_expire_day_sina,passed,provider_success,,1.442571,
-option_sse_greeks_sina,passed,provider_success,,1.561413,
-option_sse_list_sina,passed,provider_success,,1.993198,
-option_sse_minute_sina,passed_empty,provider_success,,0.708004,
-option_sse_spot_price_sina,passed,provider_success,,0.839188,
-option_sse_underlying_spot_price_sina,passed,provider_success,,1.087345,
-option_value_analysis_em,failed,upstream_transport,HTTPError,6.993939,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f301&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fields=f1%2Cf2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf298%2Cf299%2Cf249%2Cf300%2Cf330%2Cf331%2Cf332%2Cf333%2Cf334%2Cf335%2Cf336%2Cf301%2Cf152&fs=m%3A10
-option_vol_gfex,passed,provider_success,,1.311391,
-option_vol_shfe,passed,provider_success,,8.945376,
-pro_api,failed,akshare_runtime,Exception,0.08239,Exception: api init error.
-qdii_a_index_jsl,passed,provider_success,,1.274175,
-qdii_e_comm_jsl,passed,provider_success,,1.34852,
-qdii_e_index_jsl,passed,provider_success,,1.303074,
-rate_interbank,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-reits_hist_em,failed,akshare_runtime,Push2RateLimitError,1.310068,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-reits_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.959544,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-reits_realtime_em,failed,akshare_runtime,Push2RateLimitError,1.160108,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-repo_rate_hist,passed,provider_success,,1.027127,
-repo_rate_query,passed,provider_success,,1.056586,
-rv_from_futures_zh_minute_sina,passed,provider_success,,1.239,
-rv_from_stock_zh_a_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.804134,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+macro_usa_ism_non_pmi,passed,provider_success,,14.686414,
+macro_usa_ism_pmi,passed,provider_success,,26.368785,
+macro_usa_job_cuts,passed,provider_success,,15.892098,
+macro_usa_lmci,passed,provider_success,,1.966873,
+macro_usa_michigan_consumer_sentiment,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+macro_usa_nahb_house_market_index,passed,provider_success,,19.862549,
+macro_usa_new_home_sales,passed,provider_success,,26.522001,
+macro_usa_nfib_small_business,passed,provider_success,,17.622987,
+macro_usa_non_farm,passed,provider_success,,27.349403,
+macro_usa_pending_home_sales,passed,provider_success,,12.124156,
+macro_usa_personal_spending,passed,provider_success,,26.652539,
+macro_usa_phs,passed,provider_success,,1.317376,
+macro_usa_pmi,passed,provider_success,,13.066061,
+macro_usa_ppi,passed,provider_success,,9.094264,
+macro_usa_real_consumer_spending,passed,provider_success,,6.856534,
+macro_usa_retail_sales,passed,provider_success,,14.075264,
+macro_usa_rig_count,passed,provider_success,,0.757654,
+macro_usa_services_pmi,passed,provider_success,,13.147042,
+macro_usa_spcs20,passed,provider_success,,12.08669,
+macro_usa_trade_balance,passed,provider_success,,22.138673,
+macro_usa_unemployment_rate,passed,provider_success,,27.274541,
+match_main_contract,passed,provider_success,,5.906768,
+migration_area_baidu,failed,akshare_runtime,KeyError,2.2532,KeyError: 'value'
+migration_scale_baidu,passed,provider_success,,1.716258,
+movie_boxoffice_cinema_daily,failed,upstream_response,APIError,1.598839,APIError: API Error: 没有权限 (Status code: -1)
+movie_boxoffice_cinema_weekly,failed,upstream_response,APIError,0.085477,"APIError: API Error: movie_boxoffice_cinema_weekly 上游艺恩公开周榜接口当前需要权限或直接返回系统错误, 暂无法匿名获取 (Status code: -1)"
+movie_boxoffice_daily,failed,upstream_response,APIError,1.68696,APIError: API Error: 没有权限 (Status code: -1)
+movie_boxoffice_monthly,passed,provider_success,,2.931237,
+movie_boxoffice_realtime,passed,provider_success,,12.919837,
+movie_boxoffice_weekly,failed,upstream_response,APIError,0.081199,"APIError: API Error: movie_boxoffice_weekly 上游艺恩公开周榜接口当前需要权限或直接返回系统错误, 暂无法匿名获取 (Status code: -1)"
+movie_boxoffice_yearly,passed,provider_success,,6.075257,
+movie_boxoffice_yearly_first_week,passed,provider_success,,4.854655,
+news_cctv,passed,provider_success,,3.202392,
+news_economic_baidu,passed,provider_success,,7.96947,
+news_report_time_baidu,failed,akshare_runtime,[REDACTED],11.291542,[REDACTED]
+news_trade_notify_dividend_baidu,failed,akshare_runtime,[REDACTED],12.155372,[REDACTED]
+news_trade_notify_suspend_baidu,passed,provider_success,,4.851524,
+nlp_answer,passed,provider_success,,5.418998,
+online_value_artist,failed,upstream_response,JSONDecodeError,1.978649,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+option_cffex_hs300_daily_sina,passed,provider_success,,1.839353,
+option_cffex_hs300_list_sina,passed,provider_success,,2.56939,
+option_cffex_hs300_spot_sina,passed,provider_success,,2.3347,
+option_cffex_sz50_daily_sina,passed,provider_success,,1.12034,
+option_cffex_sz50_list_sina,passed,provider_success,,1.480359,
+option_cffex_sz50_spot_sina,passed,provider_success,,0.726642,
+option_cffex_zz1000_daily_sina,passed,provider_success,,2.021459,
+option_cffex_zz1000_list_sina,passed,provider_success,,2.219941,
+option_cffex_zz1000_spot_sina,passed,provider_success,,0.617537,
+option_comm_info,passed,provider_success,,3.149491,
+option_comm_symbol,passed,provider_success,,1.638363,
+option_commodity_contract_sina,passed,provider_success,,3.730827,
+option_commodity_contract_table_sina,passed,provider_success,,3.03447,
+option_commodity_hist_sina,passed,provider_success,,0.869007,
+option_contract_info_ctp,passed,provider_success,,7.042485,
+option_current_day_sse,passed,provider_success,,3.260855,
+option_current_day_szse,passed,provider_success,,1.47689,
+option_current_em,failed,akshare_runtime,Push2RateLimitError,3.582605,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+option_daily_stats_sse,passed,provider_success,,2.027845,
+option_daily_stats_szse,failed,upstream_transport,ConnectionError,2.11756,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+option_finance_board,passed,provider_success,,14.935148,
+option_finance_minute_sina,passed,provider_success,,2.203732,
+option_finance_sse_underlying,failed,akshare_runtime,TypeError,1.663744,TypeError: Invalid value '2026-12-31 16:29:06' for dtype 'float64'
+option_hist_czce,passed,provider_success,,4.55902,
+option_hist_dce,failed,upstream_response,JSONDecodeError,0.814492,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+option_hist_gfex,failed,upstream_response,JSONDecodeError,5.831029,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+option_hist_shfe,passed,provider_success,,13.095662,
+option_hist_yearly_czce,passed,provider_success,,12.12572,
+option_lhb_em,passed,provider_success,,0.511209,
+option_margin,passed,provider_success,,2.808364,
+option_margin_symbol,passed,provider_success,,1.768602,
+option_minute_em,failed,akshare_runtime,Push2RateLimitError,1.981197,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+option_premium_analysis_em,failed,upstream_transport,HTTPError,6.434918,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f250&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fields=f1%2Cf2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf161%2Cf250%2Cf330%2Cf331%2Cf332%2Cf333%2Cf334%2Cf335%2Cf337%2Cf301%2Cf152&fs=m%3A10
+option_risk_analysis_em,failed,upstream_transport,HTTPError,8.012001,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f12&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fields=f1%2Cf2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf302%2Cf303%2Cf325%2Cf326%2Cf327%2Cf329%2Cf328%2Cf301%2Cf152%2Cf154&fs=m%3A10
+option_risk_indicator_sse,passed,provider_success,,1.413067,
+option_sse_codes_sina,failed,akshare_runtime,ValueError,1.33185,"ValueError: Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+option_sse_daily_sina,passed,provider_success,,0.703467,
+option_sse_expire_day_sina,passed,provider_success,,2.58335,
+option_sse_greeks_sina,passed,provider_success,,2.451496,
+option_sse_list_sina,passed,provider_success,,1.073583,
+option_sse_minute_sina,passed_empty,provider_success,,0.625285,
+option_sse_spot_price_sina,passed,provider_success,,1.661485,
+option_sse_underlying_spot_price_sina,passed,provider_success,,1.996088,
+option_value_analysis_em,failed,upstream_transport,HTTPError,8.104192,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f301&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fields=f1%2Cf2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf298%2Cf299%2Cf249%2Cf300%2Cf330%2Cf331%2Cf332%2Cf333%2Cf334%2Cf335%2Cf336%2Cf301%2Cf152&fs=m%3A10
+option_vol_gfex,failed,upstream_response,JSONDecodeError,5.744531,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+option_vol_shfe,passed,provider_success,,12.302261,
+pro_api,failed,akshare_runtime,Exception,0.205814,Exception: api init error.
+qdii_a_index_jsl,passed,provider_success,,1.969734,
+qdii_e_comm_jsl,passed,provider_success,,1.005561,
+qdii_e_index_jsl,passed,provider_success,,1.258682,
+rate_interbank,passed,provider_success,,15.02935,
+reits_hist_em,failed,akshare_runtime,Push2RateLimitError,1.324516,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+reits_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.809822,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+reits_realtime_em,failed,akshare_runtime,Push2RateLimitError,1.225519,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+repo_rate_hist,passed,provider_success,,1.093974,
+repo_rate_query,passed,provider_success,,1.376374,
+rv_from_futures_zh_minute_sina,passed,provider_success,,11.755284,
+rv_from_stock_zh_a_hist_min_em,failed,akshare_runtime,Push2RateLimitError,1.22563,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
 search,fixture_required,fixture,,,missing required parameters: query
 set_proxies,fixture_required,fixture,,,missing required parameters: proxies
 set_timeout,fixture_required,fixture,,,missing required parameters: timeout
-set_token,passed,provider_success,,0.152626,
-spot_corn_price_soozhu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-spot_golden_benchmark_sge,passed,provider_success,,1.984432,
-spot_goods,passed,provider_success,,1.258672,
-spot_hist_sge,passed,provider_success,,1.66608,
-spot_hog_crossbred_soozhu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-spot_hog_lean_price_soozhu,passed,provider_success,,1.685323,
-spot_hog_soozhu,passed,provider_success,,2.220587,
-spot_hog_three_way_soozhu,passed,provider_success,,1.577722,
-spot_hog_year_trend_soozhu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-spot_mixed_feed_soozhu,passed,provider_success,,1.569007,
-spot_price_qh,passed,provider_success,,4.422303,
-spot_price_table_qh,passed,provider_success,,1.366163,
-spot_quotations_sge,passed,provider_success,,1.099106,
-spot_silver_benchmark_sge,passed,provider_success,,1.410176,
-spot_soybean_price_soozhu,passed,provider_success,,1.771647,
-spot_symbol_table_sge,passed,provider_success,,0.145047,
-stock_a_all_pb,passed,provider_success,,1.515254,
-stock_a_below_net_asset_statistics,passed,provider_success,,1.49842,
-stock_a_code_to_symbol,passed,provider_success,,0.089879,
-stock_a_congestion_lg,passed,provider_success,,2.502326,
-stock_a_gxl_lg,passed,provider_success,,4.557148,
-stock_a_high_low_statistics,passed,provider_success,,1.306682,
-stock_a_ttm_lyr,passed,provider_success,,1.752112,
-stock_account_statistics_em,passed,provider_success,,1.397662,
-stock_add_stock,passed,provider_success,,1.568828,
-stock_allotment_cninfo,passed,provider_success,,1.234548,
-stock_analyst_detail_em,passed,provider_success,,0.869061,
-stock_analyst_rank_em,passed,provider_success,,5.295563,
-stock_balance_sheet_by_report_delisted_em,passed,provider_success,,1.098995,
-stock_balance_sheet_by_report_em,passed,provider_success,,17.753781,
-stock_balance_sheet_by_yearly_em,passed,provider_success,,8.335583,
-stock_bid_ask_em,failed,upstream_response,JSONDecodeError,1.284141,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-stock_bj_a_spot_em,failed,akshare_runtime,Push2RateLimitError,3.430763,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_board_change_em,passed,provider_success,,1.858803,
-stock_board_concept_cons_em,failed,upstream_transport,HTTPError,9.915573,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
-stock_board_concept_hist_em,failed,upstream_transport,HTTPError,8.904767,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
-stock_board_concept_hist_min_em,failed,upstream_transport,HTTPError,11.229605,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
+set_token,passed,provider_success,,0.116667,
+spot_corn_price_soozhu,passed,provider_success,,2.984946,
+spot_golden_benchmark_sge,passed,provider_success,,2.027,
+spot_goods,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+spot_hist_sge,passed,provider_success,,1.700894,
+spot_hog_crossbred_soozhu,passed,provider_success,,2.004276,
+spot_hog_lean_price_soozhu,passed,provider_success,,1.917159,
+spot_hog_soozhu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+spot_hog_three_way_soozhu,passed,provider_success,,1.747479,
+spot_hog_year_trend_soozhu,passed,provider_success,,1.662289,
+spot_mixed_feed_soozhu,passed,provider_success,,1.723338,
+spot_price_qh,passed,provider_success,,3.459535,
+spot_price_table_qh,passed,provider_success,,0.944816,
+spot_quotations_sge,passed,provider_success,,1.783546,
+spot_silver_benchmark_sge,passed,provider_success,,1.483546,
+spot_soybean_price_soozhu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+spot_symbol_table_sge,passed,provider_success,,0.070452,
+stock_a_all_pb,passed,provider_success,,1.95366,
+stock_a_below_net_asset_statistics,failed,akshare_runtime,ValueError,1.067926,"ValueError: If using all scalar values, you must pass an index"
+stock_a_code_to_symbol,passed,provider_success,,0.079464,
+stock_a_congestion_lg,passed,provider_success,,3.289371,
+stock_a_gxl_lg,passed,provider_success,,2.981131,
+stock_a_high_low_statistics,passed,provider_success,,1.441596,
+stock_a_ttm_lyr,passed,provider_success,,1.611574,
+stock_account_statistics_em,passed,provider_success,,1.307092,
+stock_add_stock,passed,provider_success,,1.074433,
+stock_allotment_cninfo,passed,provider_success,,2.648131,
+stock_analyst_detail_em,failed,akshare_runtime,TypeError,0.849431,TypeError: 'NoneType' object is not subscriptable
+stock_analyst_rank_em,passed,provider_success,,2.970219,
+stock_balance_sheet_by_report_delisted_em,passed,provider_success,,1.558449,
+stock_balance_sheet_by_report_em,passed,provider_success,,18.911659,
+stock_balance_sheet_by_yearly_em,passed,provider_success,,7.230648,
+stock_bid_ask_em,failed,upstream_response,JSONDecodeError,1.328828,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+stock_bj_a_spot_em,failed,akshare_runtime,Push2RateLimitError,4.452001,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_board_change_em,passed,provider_success,,1.951175,
+stock_board_concept_cons_em,failed,upstream_transport,HTTPError,8.742517,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
+stock_board_concept_hist_em,failed,upstream_transport,HTTPError,13.753588,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
+stock_board_concept_hist_min_em,failed,upstream_transport,HTTPError,17.132397,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
 stock_board_concept_index_ths,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_board_concept_info_ths,passed,provider_success,,21.933988,
-stock_board_concept_name_em,failed,upstream_transport,HTTPError,9.021903,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
-stock_board_concept_name_ths,passed,provider_success,,23.125473,
-stock_board_concept_spot_em,failed,upstream_transport,HTTPError,9.866579,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
-stock_board_concept_summary_ths,passed,provider_success,,3.8411,
-stock_board_industry_cons_em,failed,akshare_runtime,Push2RateLimitError,0.818147,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_board_industry_hist_em,failed,akshare_runtime,Push2RateLimitError,0.68413,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_board_industry_hist_min_em,failed,akshare_runtime,Push2RateLimitError,1.552168,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_board_industry_index_ths,passed,provider_success,,11.093535,
-stock_board_industry_info_ths,passed,provider_success,,1.760937,
-stock_board_industry_name_em,failed,akshare_runtime,Push2RateLimitError,0.679679,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_board_industry_name_ths,passed,provider_success,,1.038648,
-stock_board_industry_spot_em,failed,akshare_runtime,Push2RateLimitError,0.60559,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_board_industry_summary_ths,passed,provider_success,,1.496935,
-stock_buffett_index_lg,passed,provider_success,,2.101849,
-stock_cash_flow_sheet_by_quarterly_em,passed,provider_success,,12.001917,
-stock_cash_flow_sheet_by_report_delisted_em,passed,provider_success,,0.991869,
-stock_cash_flow_sheet_by_report_em,passed,provider_success,,13.764333,
-stock_cash_flow_sheet_by_yearly_em,passed,provider_success,,6.533957,
-stock_cg_equity_mortgage_cninfo,passed,provider_success,,1.35172,
-stock_cg_guarantee_cninfo,passed,provider_success,,3.397884,
-stock_cg_lawsuit_cninfo,passed,provider_success,,1.6483,
-stock_changes_em,passed,provider_success,,1.079902,
-stock_circulate_stock_holder,passed,provider_success,,3.299523,
+stock_board_concept_info_ths,passed,provider_success,,17.95933,
+stock_board_concept_name_em,failed,upstream_transport,HTTPError,15.4494,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
+stock_board_concept_name_ths,passed,provider_success,,25.122359,
+stock_board_concept_spot_em,failed,upstream_transport,HTTPError,14.18481,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A3+f%3A%2150&fields=f2%2Cf3%2Cf4%2Cf8%2Cf12%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf24%2Cf25%2Cf22%2Cf33%2Cf11%2Cf62%2Cf128%2Cf124%2Cf107%2Cf104%2Cf105%2Cf136%2Cf140%2Cf141
+stock_board_concept_summary_ths,passed,provider_success,,2.9391,
+stock_board_industry_cons_em,failed,akshare_runtime,Push2RateLimitError,1.198556,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_board_industry_hist_em,failed,akshare_runtime,Push2RateLimitError,2.311616,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_board_industry_hist_min_em,failed,akshare_runtime,Push2RateLimitError,2.293755,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_board_industry_index_ths,passed,provider_success,,9.153447,
+stock_board_industry_info_ths,passed,provider_success,,2.104014,
+stock_board_industry_name_em,failed,akshare_runtime,Push2RateLimitError,1.219355,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_board_industry_name_ths,passed,provider_success,,1.184709,
+stock_board_industry_spot_em,failed,akshare_runtime,Push2RateLimitError,1.980588,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_board_industry_summary_ths,passed,provider_success,,1.799468,
+stock_buffett_index_lg,passed,provider_success,,2.788269,
+stock_cash_flow_sheet_by_quarterly_em,passed,provider_success,,15.577837,
+stock_cash_flow_sheet_by_report_delisted_em,passed,provider_success,,0.803893,
+stock_cash_flow_sheet_by_report_em,passed,provider_success,,13.972582,
+stock_cash_flow_sheet_by_yearly_em,passed,provider_success,,6.470205,
+stock_cg_equity_mortgage_cninfo,passed,provider_success,,3.72535,
+stock_cg_guarantee_cninfo,passed,provider_success,,3.544578,
+stock_cg_lawsuit_cninfo,passed,provider_success,,4.529754,
+stock_changes_em,passed,provider_success,,2.251464,
+stock_circulate_stock_holder,passed,provider_success,,1.740951,
 stock_classify_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_comment_detail_scrd_desire_em,passed,provider_success,,0.685144,
-stock_comment_detail_scrd_focus_em,passed,provider_success,,0.512584,
-stock_comment_detail_zhpj_lspf_em,passed,provider_success,,0.459539,
-stock_comment_detail_zlkp_jgcyd_em,passed,provider_success,,1.146035,
-stock_comment_em,passed,provider_success,,22.505161,
-stock_concept_cons_futu,passed,provider_success,,2.596906,
-stock_concept_fund_flow_hist,failed,upstream_transport,HTTPError,6.900779,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fields=f3%2Cf12%2Cf13%2Cf14%2Cf62&fid=f62&fs=m%3A90%2Bt%3A3&ut=b2884a393a59ad64002292a3e90d46a5&_=1797379601034
-stock_cy_a_spot_em,failed,akshare_runtime,Push2RateLimitError,1.479216,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_cyq_em,failed,akshare_runtime,Push2RateLimitError,0.601042,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_dividend_cninfo,passed,provider_success,,0.994984,
+stock_comment_detail_scrd_desire_em,passed,provider_success,,0.410236,
+stock_comment_detail_scrd_focus_em,passed,provider_success,,0.455175,
+stock_comment_detail_zhpj_lspf_em,passed,provider_success,,1.04702,
+stock_comment_detail_zlkp_jgcyd_em,passed,provider_success,,1.067109,
+stock_comment_em,passed,provider_success,,21.37825,
+stock_concept_cons_futu,passed,provider_success,,1.854209,
+stock_concept_fund_flow_hist,failed,upstream_transport,HTTPError,8.98573,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fields=f3%2Cf12%2Cf13%2Cf14%2Cf62&fid=f62&fs=m%3A90%2Bt%3A3&ut=b2884a393a59ad64002292a3e90d46a5&_=1798805860109
+stock_cy_a_spot_em,failed,akshare_runtime,Push2RateLimitError,1.755033,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_cyq_em,failed,akshare_runtime,Push2RateLimitError,0.909883,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_dividend_cninfo,passed,provider_success,,2.646882,
 stock_dxsyl_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_dzjy_hygtj,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_dzjy_hyyybtj,passed,provider_success,,2.268907,
-stock_dzjy_mrmx,passed,provider_success,,0.613292,
-stock_dzjy_mrtj,passed,provider_success,,0.593386,
-stock_dzjy_sctj,passed,provider_success,,14.939935,
-stock_dzjy_yybph,passed,provider_success,,5.238581,
-stock_ebs_lg,failed,akshare_runtime,KeyError,3.163349,"KeyError: ""['股债利差均线'] not in index"""
-stock_esg_hz_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_dzjy_hygtj,passed,provider_success,,5.11967,
+stock_dzjy_hyyybtj,passed,provider_success,,1.801944,
+stock_dzjy_mrmx,passed,provider_success,,0.443956,
+stock_dzjy_mrtj,passed,provider_success,,0.948674,
+stock_dzjy_sctj,passed,provider_success,,13.691958,
+stock_dzjy_yybph,passed,provider_success,,3.881822,
+stock_ebs_lg,failed,akshare_runtime,KeyError,2.635484,"KeyError: ""['股债利差均线'] not in index"""
+stock_esg_hz_sina,failed,akshare_runtime,ReadTimeout,10.739274,"ReadTimeout: HTTPSConnectionPool(host='global.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)"
 stock_esg_msci_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_esg_rate_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_esg_rft_sina,passed,provider_success,,1.483284,
-stock_esg_zd_sina,passed,provider_success,,2.751167,
-stock_fhps_detail_em,passed,provider_success,,1.500639,
-stock_fhps_detail_ths,passed,provider_success,,2.091284,
-stock_fhps_em,passed,provider_success,,26.41589,
-stock_financial_abstract,passed,provider_success,,2.998187,
-stock_financial_abstract_new_ths,passed,provider_success,,1.858393,
-stock_financial_abstract_ths,passed,provider_success,,2.013969,
-stock_financial_analysis_indicator,passed,provider_success,,7.345662,
-stock_financial_analysis_indicator_em,passed,provider_success,,0.738664,
-stock_financial_benefit_new_ths,passed,provider_success,,1.740663,
-stock_financial_benefit_ths,passed,provider_success,,3.087193,
-stock_financial_cash_new_ths,passed,provider_success,,1.875168,
-stock_financial_cash_ths,passed,provider_success,,3.751883,
-stock_financial_debt_new_ths,passed,provider_success,,1.327027,
-stock_financial_debt_ths,passed,provider_success,,2.473413,
-stock_financial_hk_analysis_indicator_em,passed,provider_success,,0.724349,
-stock_financial_hk_report_em,passed,provider_success,,1.168278,
-stock_financial_report_sina,passed,provider_success,,3.311914,
-stock_financial_us_analysis_indicator_em,passed,provider_success,,0.933141,
-stock_financial_us_report_em,passed,provider_success,,1.744089,
-stock_fund_flow_big_deal,failed,akshare_runtime,AttributeError,0.579072,AttributeError: 'NoneType' object has no attribute 'text'
-stock_fund_flow_concept,passed,provider_success,,4.894584,
+stock_esg_rft_sina,passed,provider_success,,1.342098,
+stock_esg_zd_sina,passed,provider_success,,2.158255,
+stock_fhps_detail_em,passed,provider_success,,1.003276,
+stock_fhps_detail_ths,passed,provider_success,,2.581563,
+stock_fhps_em,passed,provider_success,,18.218073,
+stock_financial_abstract,passed,provider_success,,3.448801,
+stock_financial_abstract_new_ths,passed,provider_success,,1.300286,
+stock_financial_abstract_ths,passed,provider_success,,3.050211,
+stock_financial_analysis_indicator,passed,provider_success,,8.933342,
+stock_financial_analysis_indicator_em,passed,provider_success,,0.621457,
+stock_financial_benefit_new_ths,passed,provider_success,,1.043452,
+stock_financial_benefit_ths,passed,provider_success,,5.838882,
+stock_financial_cash_new_ths,passed,provider_success,,2.184683,
+stock_financial_cash_ths,passed,provider_success,,3.783842,
+stock_financial_debt_new_ths,passed,provider_success,,1.084971,
+stock_financial_debt_ths,passed,provider_success,,3.419279,
+stock_financial_hk_analysis_indicator_em,passed,provider_success,,0.929636,
+stock_financial_hk_report_em,passed,provider_success,,0.893282,
+stock_financial_report_sina,passed,provider_success,,5.439442,
+stock_financial_us_analysis_indicator_em,passed,provider_success,,1.333929,
+stock_financial_us_report_em,passed,provider_success,,2.066908,
+stock_fund_flow_big_deal,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_fund_flow_concept,passed,provider_success,,3.843584,
 stock_fund_flow_individual,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_fund_flow_industry,passed,provider_success,,2.275673,
-stock_fund_stock_holder,passed,provider_success,,1.423265,
-stock_gddh_em,passed,provider_success,,21.83993,
+stock_fund_flow_industry,passed,provider_success,,1.806131,
+stock_fund_stock_holder,passed,provider_success,,2.277555,
+stock_gddh_em,passed,provider_success,,24.692009,
 stock_gdfx_free_holding_analyse_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_free_holding_change_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_free_holding_detail_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_free_holding_statistics_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_free_holding_teamwork_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_gdfx_free_top_10_em,passed,provider_success,,1.133169,
+stock_gdfx_free_top_10_em,passed,provider_success,,0.446737,
 stock_gdfx_holding_analyse_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_holding_change_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_holding_detail_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_holding_statistics_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_gdfx_holding_teamwork_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_gdfx_top_10_em,passed,provider_success,,0.515052,
+stock_gdfx_top_10_em,passed,provider_success,,1.113315,
 stock_ggcg_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_gpzy_distribute_statistics_bank_em,failed,akshare_runtime,TypeError,0.578269,TypeError: 'NoneType' object is not subscriptable
-stock_gpzy_distribute_statistics_company_em,failed,akshare_runtime,TypeError,0.364884,TypeError: 'NoneType' object is not subscriptable
-stock_gpzy_individual_pledge_ratio_detail_em,passed,provider_success,,2.952096,
-stock_gpzy_industry_data_em,passed,provider_success,,0.775123,
+stock_gpzy_distribute_statistics_bank_em,failed,akshare_runtime,TypeError,0.432285,TypeError: 'NoneType' object is not subscriptable
+stock_gpzy_distribute_statistics_company_em,failed,akshare_runtime,TypeError,0.513343,TypeError: 'NoneType' object is not subscriptable
+stock_gpzy_individual_pledge_ratio_detail_em,passed,provider_success,,2.378957,
+stock_gpzy_industry_data_em,passed,provider_success,,0.700714,
 stock_gpzy_pledge_ratio_detail_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_gpzy_pledge_ratio_em,passed,provider_success,,6.994034,
-stock_gpzy_profile_em,passed,provider_success,,4.60031,
-stock_gsrl_gsdt_em,passed,provider_success,,5.221077,
-stock_history_dividend,passed,provider_success,,1.918694,
-stock_history_dividend_detail,passed,provider_success,,0.981716,
-stock_hk_company_profile_em,passed,provider_success,,0.394593,
-stock_hk_daily,passed,provider_success,,1.128646,
-stock_hk_dividend_payout_em,passed,provider_success,,0.366863,
-stock_hk_famous_spot_em,failed,akshare_runtime,Push2RateLimitError,1.138507,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_fhpx_detail_ths,passed,provider_success,,0.776583,
-stock_hk_financial_indicator_em,passed,provider_success,,0.552418,
-stock_hk_ggt_components_em,failed,akshare_runtime,Push2RateLimitError,0.709851,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_growth_comparison_em,passed,provider_success,,0.581136,
-stock_hk_gxl_lg,passed,provider_success,,1.684591,
-stock_hk_hist,failed,akshare_runtime,Push2RateLimitError,1.405666,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_hist_min_em,failed,akshare_runtime,Push2RateLimitError,1.365481,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_hot_rank_detail_em,passed,provider_success,,0.832048,
-stock_hk_hot_rank_detail_realtime_em,passed,provider_success,,0.795867,
-stock_hk_hot_rank_em,passed,provider_success,,2.776797,
-stock_hk_hot_rank_latest_em,passed,provider_success,,0.643012,
-stock_hk_index_daily_em,failed,akshare_runtime,Push2RateLimitError,1.113992,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_index_daily_sina,passed,provider_success,,1.03184,
-stock_hk_index_spot_em,failed,akshare_runtime,Push2RateLimitError,1.078178,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_index_spot_sina,passed,provider_success,,0.655293,
-stock_hk_indicator_eniu,failed,akshare_runtime,ConnectTimeout,10.325885,"ConnectTimeout: HTTPSConnectionPool(host='eniu.com', port=443): Max retries exceeded with url: /chart/peh/hk01093 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eniu.com', port=443) at 0x72157035eba0>, 'Connection to eniu.com timed out. (connect timeout=10)'))"
-stock_hk_main_board_spot_em,failed,akshare_runtime,Push2RateLimitError,0.985295,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_profit_forecast_et,passed,provider_success,,1.088949,
-stock_hk_scale_comparison_em,passed,provider_success,,0.409758,
-stock_hk_security_profile_em,passed,provider_success,,0.588682,
+stock_gpzy_pledge_ratio_em,passed,provider_success,,9.406887,
+stock_gpzy_profile_em,passed,provider_success,,3.346655,
+stock_gsrl_gsdt_em,passed,provider_success,,1.533883,
+stock_history_dividend,passed,provider_success,,2.782784,
+stock_history_dividend_detail,passed,provider_success,,2.707678,
+stock_hk_company_profile_em,passed,provider_success,,0.417019,
+stock_hk_daily,passed,provider_success,,2.755189,
+stock_hk_dividend_payout_em,passed,provider_success,,0.704263,
+stock_hk_famous_spot_em,failed,akshare_runtime,Push2RateLimitError,1.275693,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_fhpx_detail_ths,passed,provider_success,,0.709421,
+stock_hk_financial_indicator_em,passed,provider_success,,0.5728,
+stock_hk_ggt_components_em,failed,akshare_runtime,Push2RateLimitError,7.303031,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_growth_comparison_em,passed,provider_success,,0.682077,
+stock_hk_gxl_lg,passed,provider_success,,1.514712,
+stock_hk_hist,failed,akshare_runtime,Push2RateLimitError,1.181573,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_hist_min_em,failed,akshare_runtime,Push2RateLimitError,1.127125,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_hot_rank_detail_em,passed,provider_success,,1.700668,
+stock_hk_hot_rank_detail_realtime_em,passed,provider_success,,4.186026,
+stock_hk_hot_rank_em,passed,provider_success,,4.589123,
+stock_hk_hot_rank_latest_em,passed,provider_success,,0.906562,
+stock_hk_index_daily_em,failed,akshare_runtime,Push2RateLimitError,1.196492,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_index_daily_sina,passed,provider_success,,1.315515,
+stock_hk_index_spot_em,failed,akshare_runtime,Push2RateLimitError,2.254598,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_index_spot_sina,passed,provider_success,,0.700874,
+stock_hk_indicator_eniu,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_hk_main_board_spot_em,failed,akshare_runtime,Push2RateLimitError,0.959786,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_profit_forecast_et,failed,akshare_runtime,ValueError,0.129243,ValueError: No tables found
+stock_hk_scale_comparison_em,passed,provider_success,,0.523317,
+stock_hk_security_profile_em,passed,provider_success,,0.69914,
 stock_hk_spot,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_hk_spot_em,failed,akshare_runtime,Push2RateLimitError,0.950351,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_hk_valuation_baidu,passed,provider_success,,0.651921,
-stock_hk_valuation_comparison_em,passed,provider_success,,0.368667,
-stock_hold_change_cninfo,passed,provider_success,,3.907603,
-stock_hold_control_cninfo,passed,provider_success,,4.336238,
-stock_hold_management_detail_cninfo,passed,provider_success,,2.608592,
+stock_hk_spot_em,failed,akshare_runtime,Push2RateLimitError,1.064032,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_hk_valuation_baidu,passed,provider_success,,0.996269,
+stock_hk_valuation_comparison_em,passed,provider_success,,0.445935,
+stock_hold_change_cninfo,passed,provider_success,,2.662357,
+stock_hold_control_cninfo,passed,provider_success,,5.370465,
+stock_hold_management_detail_cninfo,passed,provider_success,,9.319103,
 stock_hold_management_detail_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_hold_management_person_em,passed,provider_success,,0.489355,
-stock_hold_num_cninfo,passed,provider_success,,3.860483,
-stock_hot_deal_xq,failed,akshare_runtime,NetworkError,1.33405,NetworkError: Failed to request Xueqiu hot rank endpoint: Expecting value: line 1 column 1 (char 0)
-stock_hot_follow_xq,failed,akshare_runtime,NetworkError,1.470912,NetworkError: Failed to request Xueqiu hot rank endpoint: Expecting value: line 1 column 1 (char 0)
-stock_hot_keyword_em,passed,provider_success,,0.730185,
-stock_hot_rank_detail_em,passed,provider_success,,1.31961,
-stock_hot_rank_detail_realtime_em,passed,provider_success,,0.641061,
-stock_hot_rank_em,passed,provider_success,,2.805824,
-stock_hot_rank_latest_em,passed,provider_success,,0.676802,
-stock_hot_rank_relate_em,passed,provider_success,,0.771659,
-stock_hot_search_baidu,failed,akshare_runtime,KeyError,0.826325,KeyError: 'list'
-stock_hot_tweet_xq,failed,akshare_runtime,NetworkError,1.0929,NetworkError: Failed to request Xueqiu hot rank endpoint: Expecting value: line 1 column 1 (char 0)
-stock_hot_up_em,passed,provider_success,,2.718714,
-stock_hsgt_board_rank_em,failed,akshare_runtime,TypeError,1.966262,TypeError: 'NoneType' object is not subscriptable
-stock_hsgt_fund_flow_summary_em,passed,provider_success,,0.631576,
-stock_hsgt_fund_min_em,passed,provider_success,,2.194481,
-stock_hsgt_hist_em,passed,provider_success,,7.465849,
-stock_hsgt_hold_stock_em,failed,akshare_runtime,TypeError,1.613596,TypeError: 'NoneType' object is not subscriptable
-stock_hsgt_individual_detail_em,failed,akshare_runtime,TypeError,1.039142,TypeError: 'NoneType' object is not subscriptable
-stock_hsgt_individual_em,passed,provider_success,,6.056837,
-stock_hsgt_institution_statistics_em,failed,akshare_runtime,TypeError,0.516359,TypeError: 'NoneType' object is not subscriptable
-stock_hsgt_sh_hk_spot_em,failed,upstream_transport,HTTPError,7.578643,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&fs=b%3ADLMK0144&fields=f12%2Cf13%2Cf14%2Cf19%2Cf1%2Cf2%2Cf4%2Cf3%2Cf152%2Cf17%2Cf18%2Cf15%2Cf16%2Cf5%2Cf6&fid=f12&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
-stock_hsgt_stock_statistics_em,failed,akshare_runtime,TypeError,0.446516,TypeError: 'NoneType' object is not subscriptable
-stock_index_pb_lg,passed,provider_success,,1.84002,
-stock_index_pe_lg,passed,provider_success,,2.025671,
-stock_individual_basic_info_hk_xq,failed,akshare_runtime,[REDACTED],3.106493,[REDACTED]
-stock_individual_basic_info_us_xq,failed,akshare_runtime,[REDACTED],2.487561,[REDACTED]
-stock_individual_basic_info_xq,failed,akshare_runtime,[REDACTED],2.674809,[REDACTED]
-stock_individual_fund_flow,passed,provider_success,,0.955641,
-stock_individual_fund_flow_rank,failed,upstream_response,JSONDecodeError,1.118761,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-stock_individual_info_em,failed,upstream_response,JSONDecodeError,1.006848,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+stock_hold_management_person_em,passed,provider_success,,0.540539,
+stock_hold_num_cninfo,passed,provider_success,,16.53413,
+stock_hot_deal_xq,failed,akshare_runtime,NetworkError,1.590251,NetworkError: Failed to request Xueqiu hot rank endpoint: Expecting value: line 1 column 1 (char 0)
+stock_hot_follow_xq,failed,akshare_runtime,NetworkError,1.620575,NetworkError: Failed to request Xueqiu hot rank endpoint: Expecting value: line 1 column 1 (char 0)
+stock_hot_keyword_em,passed,provider_success,,3.101332,
+stock_hot_rank_detail_em,passed,provider_success,,1.935013,
+stock_hot_rank_detail_realtime_em,passed,provider_success,,0.871071,
+stock_hot_rank_em,failed,upstream_response,JSONDecodeError,4.388969,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+stock_hot_rank_latest_em,passed,provider_success,,0.675692,
+stock_hot_rank_relate_em,passed,provider_success,,1.887077,
+stock_hot_search_baidu,passed,provider_success,,1.05003,
+stock_hot_tweet_xq,failed,akshare_runtime,NetworkError,1.474579,NetworkError: Failed to request Xueqiu hot rank endpoint: Expecting value: line 1 column 1 (char 0)
+stock_hot_up_em,passed,provider_success,,3.430521,
+stock_hsgt_board_rank_em,failed,akshare_runtime,TypeError,1.155909,TypeError: 'NoneType' object is not subscriptable
+stock_hsgt_fund_flow_summary_em,passed,provider_success,,0.387619,
+stock_hsgt_fund_min_em,passed,provider_success,,3.367829,
+stock_hsgt_hist_em,passed,provider_success,,8.60738,
+stock_hsgt_hold_stock_em,failed,akshare_runtime,TypeError,1.199155,TypeError: 'NoneType' object is not subscriptable
+stock_hsgt_individual_detail_em,failed,akshare_runtime,TypeError,2.467493,TypeError: 'NoneType' object is not subscriptable
+stock_hsgt_individual_em,passed,provider_success,,9.205433,
+stock_hsgt_institution_statistics_em,failed,akshare_runtime,TypeError,0.536612,TypeError: 'NoneType' object is not subscriptable
+stock_hsgt_sh_hk_spot_em,failed,upstream_transport,HTTPError,8.500884,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&fs=b%3ADLMK0144&fields=f12%2Cf13%2Cf14%2Cf19%2Cf1%2Cf2%2Cf4%2Cf3%2Cf152%2Cf17%2Cf18%2Cf15%2Cf16%2Cf5%2Cf6&fid=f12&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
+stock_hsgt_stock_statistics_em,failed,akshare_runtime,TypeError,1.054692,TypeError: 'NoneType' object is not subscriptable
+stock_index_pb_lg,passed,provider_success,,2.336598,
+stock_index_pe_lg,passed,provider_success,,1.601111,
+stock_individual_basic_info_hk_xq,failed,akshare_runtime,[REDACTED],2.621453,[REDACTED]
+stock_individual_basic_info_us_xq,failed,akshare_runtime,[REDACTED],2.386286,[REDACTED]
+stock_individual_basic_info_xq,failed,akshare_runtime,[REDACTED],2.633479,[REDACTED]
+stock_individual_fund_flow,passed,provider_success,,0.790637,
+stock_individual_fund_flow_rank,failed,upstream_response,JSONDecodeError,1.332762,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+stock_individual_info_em,failed,upstream_response,JSONDecodeError,1.359043,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 stock_individual_notice_report,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_individual_spot_xq,failed,akshare_runtime,[REDACTED],3.871937,[REDACTED]
-stock_industry_category_cninfo,passed,provider_success,,1.763831,
-stock_industry_change_cninfo,passed,provider_success,,0.772795,
-stock_industry_clf_hist_sw,failed,upstream_transport,SSLError,0.484486,"SSLError: HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /swindex/pdf/SwClass2021/StockClassifyUse_stock.xls (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)')))"
-stock_industry_pe_ratio_cninfo,failed,akshare_runtime,ValueError,1.09379,"ValueError: Length mismatch: Expected axis has 0 elements, new values have 12 elements"
-stock_info_a_code_name,passed,provider_success,,20.378442,
-stock_info_bj_name_code,passed,provider_success,,11.555444,
-stock_info_change_name,passed,provider_success,,1.008846,
-stock_info_cjzc_em,passed,provider_success,,2.87341,
-stock_info_global_cls,passed,provider_success,,1.181299,
-stock_info_global_em,passed,provider_success,,1.582867,
-stock_info_global_futu,passed,provider_success,,0.521733,
-stock_info_global_sina,passed,provider_success,,2.425312,
-stock_info_global_ths,passed,provider_success,,1.578908,
-stock_info_sh_delist,failed,upstream_transport,ConnectionError,0.297656,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-stock_info_sh_name_code,passed,provider_success,,3.146971,
-stock_info_sz_change_name,passed,provider_success,,0.835893,
-stock_info_sz_delist,failed,upstream_transport,ConnectionError,2.067112,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-stock_info_sz_name_code,failed,upstream_transport,ConnectionError,1.673185,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-stock_inner_trade_xq,failed,akshare_runtime,NetworkError,1.10013,NetworkError: Failed to request Xueqiu inner trade endpoint: Expecting value: line 1 column 1 (char 0)
-stock_institute_hold,passed,provider_success,,1.123451,
-stock_institute_hold_detail,passed_empty,provider_success,,1.004148,
-stock_institute_recommend,passed_empty,provider_success,,1.223811,
-stock_institute_recommend_detail,passed,provider_success,,1.287363,
-stock_intraday_em,failed,akshare_runtime,Push2RateLimitError,1.020569,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_intraday_sina,failed,akshare_runtime,KeyError,1.769377,KeyError: 'ticktime'
-stock_ipo_benefit_ths,failed,akshare_runtime,AttributeError,0.753779,AttributeError: 'NoneType' object has no attribute 'text'
-stock_ipo_declare_em,passed,provider_success,,25.608107,
-stock_ipo_hk_ths,passed,provider_success,,1.169437,
-stock_ipo_info,passed,provider_success,,0.796825,
-stock_ipo_review_em,passed,provider_success,,22.191536,
-stock_ipo_summary_cninfo,passed,provider_success,,2.303196,
-stock_ipo_ths,passed,provider_success,,1.117444,
-stock_ipo_tutor_em,passed,provider_success,,18.603199,
-stock_irm_ans_cninfo,passed,provider_success,,1.019596,
-stock_irm_cninfo,passed,provider_success,,4.075568,
+stock_individual_spot_xq,failed,akshare_runtime,[REDACTED],3.165381,[REDACTED]
+stock_industry_category_cninfo,passed,provider_success,,3.022636,
+stock_industry_change_cninfo,passed,provider_success,,3.017348,
+stock_industry_clf_hist_sw,failed,upstream_transport,SSLError,0.824954,"SSLError: HTTPSConnectionPool(host='www.swsresearch.com', port=443): Max retries exceeded with url: /swindex/pdf/SwClass2021/StockClassifyUse_stock.xls (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1087)')))"
+stock_industry_pe_ratio_cninfo,failed,akshare_runtime,ValueError,5.159162,"ValueError: Length mismatch: Expected axis has 0 elements, new values have 12 elements"
+stock_info_a_code_name,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_info_bj_name_code,passed,provider_success,,22.229117,
+stock_info_change_name,passed,provider_success,,1.047703,
+stock_info_cjzc_em,passed,provider_success,,2.901723,
+stock_info_global_cls,passed,provider_success,,1.183822,
+stock_info_global_em,passed,provider_success,,1.905018,
+stock_info_global_futu,passed,provider_success,,1.065598,
+stock_info_global_sina,passed,provider_success,,0.826062,
+stock_info_global_ths,passed,provider_success,,2.002275,
+stock_info_sh_delist,passed,provider_success,,4.585414,
+stock_info_sh_name_code,passed,provider_success,,4.496059,
+stock_info_sz_change_name,passed,provider_success,,1.171045,
+stock_info_sz_delist,failed,upstream_transport,ConnectionError,1.947343,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+stock_info_sz_name_code,failed,upstream_transport,ConnectionError,3.141796,"ConnectionError: HTTPSConnectionPool(host='www.szse.cn', port=443): Max retries exceeded with url: /api/report/ShowReport?SHOWTYPE=xlsx&CATALOGID=1110&TABKEY=tab1&random=0.6935816432433362 (Caused by NewConnectionError(""HTTPSConnection(host='www.szse.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+stock_inner_trade_xq,failed,akshare_runtime,NetworkError,1.778755,NetworkError: Failed to request Xueqiu inner trade endpoint: Expecting value: line 1 column 1 (char 0)
+stock_institute_hold,passed,provider_success,,1.020052,
+stock_institute_hold_detail,failed,akshare_runtime,ReadTimeout,10.614113,"ReadTimeout: HTTPSConnectionPool(host='vip.stock.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)"
+stock_institute_recommend,passed_empty,provider_success,,1.433467,
+stock_institute_recommend_detail,passed,provider_success,,2.66425,
+stock_intraday_em,passed,provider_success,,3.455732,
+stock_intraday_sina,failed,akshare_runtime,KeyError,1.131029,KeyError: 'ticktime'
+stock_ipo_benefit_ths,failed,akshare_runtime,AttributeError,2.271613,AttributeError: 'NoneType' object has no attribute 'text'
+stock_ipo_declare_em,passed,provider_success,,25.171492,
+stock_ipo_hk_ths,passed,provider_success,,1.167566,
+stock_ipo_info,failed,akshare_runtime,ReadTimeout,10.362185,"ReadTimeout: HTTPSConnectionPool(host='vip.stock.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)"
+stock_ipo_review_em,passed,provider_success,,23.618962,
+stock_ipo_summary_cninfo,passed,provider_success,,1.374245,
+stock_ipo_ths,passed,provider_success,,2.373265,
+stock_ipo_tutor_em,passed,provider_success,,18.635426,
+stock_irm_ans_cninfo,passed,provider_success,,3.529381,
+stock_irm_cninfo,passed,provider_success,,11.751611,
 stock_jgdy_detail_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_jgdy_tj_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_js_weibo_nlp_time,passed,provider_success,,0.716347,
-stock_js_weibo_report,passed,provider_success,,1.084152,
-stock_kc_a_spot_em,failed,akshare_runtime,Push2RateLimitError,0.733085,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_lh_yyb_capital,passed,provider_success,,2.936157,
-stock_lh_yyb_control,passed,provider_success,,2.690946,
-stock_lh_yyb_most,passed,provider_success,,4.327066,
-stock_lhb_detail_daily_sina,passed,provider_success,,1.106029,
-stock_lhb_detail_em,passed,provider_success,,5.432194,
-stock_lhb_ggtj_sina,passed,provider_success,,7.547264,
-stock_lhb_hyyyb_em,passed,provider_success,,1.873242,
-stock_lhb_jgmmtj_em,passed,provider_success,,2.819649,
-stock_lhb_jgmx_sina,passed,provider_success,,4.486966,
-stock_lhb_jgstatistic_em,passed,provider_success,,2.654915,
-stock_lhb_jgzz_sina,passed,provider_success,,4.801452,
-stock_lhb_stock_detail_date_em,passed,provider_success,,0.578129,
-stock_lhb_stock_detail_em,passed,provider_success,,0.590664,
-stock_lhb_stock_statistic_em,passed,provider_success,,1.792563,
-stock_lhb_traderstatistic_em,passed,provider_success,,4.567666,
-stock_lhb_yyb_detail_em,passed,provider_success,,2.276677,
-stock_lhb_yybph_em,passed,provider_success,,9.676046,
-stock_lhb_yytj_sina,passed,provider_success,,17.363811,
-stock_lrb_em,passed,provider_success,,24.95545,
-stock_main_fund_flow,failed,upstream_transport,HTTPError,7.779487,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f184&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&fields=f2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf62%2Cf184%2Cf225%2Cf165%2Cf263%2Cf109%2Cf175%2Cf264%2Cf160%2Cf100%2Cf124%2Cf265%2Cf1&ut=b2884a393a59ad64002292a3e90d46a5&fs=m%3A0%2Bt%3A6%2Bf%3A%212%2Cm%3A0%2Bt%3A13%2Bf%3A%212%2Cm%3A0%2Bt%3A80%2Bf%3A%212%2Cm%3A1%2Bt%3A2%2Bf%3A%212%2Cm%3A1%2Bt%3A23%2Bf%3A%212%2Cm%3A0%2Bt%3A7%2Bf%3A%212%2Cm%3A1%2Bt%3A3%2Bf%3A%212
-stock_main_stock_holder,passed,provider_success,,1.495558,
-stock_management_change_ths,passed,provider_success,,2.257503,
-stock_margin_account_info,passed,provider_success,,14.518404,
-stock_margin_bse,passed,provider_success,,1.387667,
-stock_margin_detail_bse,passed,provider_success,,16.906523,
-stock_margin_detail_sse,failed,upstream_transport,ConnectionError,0.292184,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-stock_margin_detail_szse,passed,provider_success,,1.932171,
-stock_margin_ratio_pa,passed,provider_success,,3.248618,
-stock_margin_sse,passed,provider_success,,2.026035,
-stock_margin_szse,passed,provider_success,,0.722105,
-stock_margin_underlying_info_bse,passed,provider_success,,16.164067,
-stock_margin_underlying_info_szse,passed,provider_success,,0.853428,
-stock_market_activity_legu,passed,provider_success,,0.934615,
-stock_market_fund_flow,failed,akshare_runtime,Push2RateLimitError,1.001559,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_market_pb_lg,passed,provider_success,,1.712145,
-stock_market_pe_lg,passed,provider_success,,1.944677,
-stock_new_a_spot_em,failed,akshare_runtime,Push2RateLimitError,1.089311,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_new_gh_cninfo,failed,akshare_runtime,ValueError,0.991786,"ValueError: Length mismatch: Expected axis has 0 elements, new values have 6 elements"
-stock_new_ipo_cninfo,passed,provider_success,,1.379434,
-stock_news_em,passed,provider_success,,0.757116,
-stock_news_main_cx,passed,provider_success,,1.916844,
+stock_js_weibo_nlp_time,passed,provider_success,,0.844726,
+stock_js_weibo_report,passed,provider_success,,1.348915,
+stock_kc_a_spot_em,failed,akshare_runtime,Push2RateLimitError,0.733779,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_lh_yyb_capital,passed,provider_success,,12.482531,
+stock_lh_yyb_control,passed,provider_success,,12.263007,
+stock_lh_yyb_most,passed,provider_success,,12.706855,
+stock_lhb_detail_daily_sina,passed,provider_success,,2.136212,
+stock_lhb_detail_em,passed,provider_success,,5.907388,
+stock_lhb_ggtj_sina,failed,akshare_runtime,ReadTimeout,11.018064,"ReadTimeout: HTTPSConnectionPool(host='vip.stock.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)"
+stock_lhb_hyyyb_em,passed,provider_success,,2.838439,
+stock_lhb_jgmmtj_em,passed,provider_success,,11.25881,
+stock_lhb_jgmx_sina,passed,provider_success,,11.60249,
+stock_lhb_jgstatistic_em,passed,provider_success,,2.58789,
+stock_lhb_jgzz_sina,passed,provider_success,,5.747476,
+stock_lhb_stock_detail_date_em,passed,provider_success,,0.584063,
+stock_lhb_stock_detail_em,passed,provider_success,,0.36756,
+stock_lhb_stock_statistic_em,passed,provider_success,,1.429284,
+stock_lhb_traderstatistic_em,passed,provider_success,,3.861717,
+stock_lhb_yyb_detail_em,passed,provider_success,,2.54365,
+stock_lhb_yybph_em,passed,provider_success,,5.923641,
+stock_lhb_yytj_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_lrb_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_main_fund_flow,failed,upstream_transport,HTTPError,7.578865,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f184&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&fields=f2%2Cf3%2Cf12%2Cf13%2Cf14%2Cf62%2Cf184%2Cf225%2Cf165%2Cf263%2Cf109%2Cf175%2Cf264%2Cf160%2Cf100%2Cf124%2Cf265%2Cf1&ut=b2884a393a59ad64002292a3e90d46a5&fs=m%3A0%2Bt%3A6%2Bf%3A%212%2Cm%3A0%2Bt%3A13%2Bf%3A%212%2Cm%3A0%2Bt%3A80%2Bf%3A%212%2Cm%3A1%2Bt%3A2%2Bf%3A%212%2Cm%3A1%2Bt%3A23%2Bf%3A%212%2Cm%3A0%2Bt%3A7%2Bf%3A%212%2Cm%3A1%2Bt%3A3%2Bf%3A%212
+stock_main_stock_holder,passed,provider_success,,2.1005,
+stock_management_change_ths,passed,provider_success,,2.126575,
+stock_margin_account_info,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_margin_bse,passed,provider_success,,2.388977,
+stock_margin_detail_bse,passed,provider_success,,23.907488,
+stock_margin_detail_sse,passed,provider_success,,3.194399,
+stock_margin_detail_szse,passed,provider_success,,1.865938,
+stock_margin_ratio_pa,passed,provider_success,,4.543116,
+stock_margin_sse,passed,provider_success,,9.381985,
+stock_margin_szse,failed,upstream_transport,ConnectionError,1.625324,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+stock_margin_underlying_info_bse,passed,provider_success,,27.097242,
+stock_margin_underlying_info_szse,passed,provider_success,,1.015402,
+stock_market_activity_legu,failed,akshare_runtime,ValueError,1.470206,ValueError: No tables found
+stock_market_fund_flow,failed,akshare_runtime,Push2RateLimitError,0.811193,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_market_pb_lg,passed,provider_success,,2.122208,
+stock_market_pe_lg,passed,provider_success,,1.626554,
+stock_new_a_spot_em,failed,akshare_runtime,Push2RateLimitError,2.101206,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_new_gh_cninfo,failed,akshare_runtime,ValueError,1.310574,"ValueError: Length mismatch: Expected axis has 0 elements, new values have 6 elements"
+stock_new_ipo_cninfo,passed,provider_success,,1.910156,
+stock_news_em,passed,provider_success,,1.791791,
+stock_news_main_cx,passed,provider_success,,3.180863,
 stock_notice_report,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_pg_em,passed,provider_success,,5.828291,
-stock_price_js,failed,upstream_response,JSONDecodeError,1.054274,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-stock_profile_cninfo,passed,provider_success,,1.250012,
+stock_pg_em,passed,provider_success,,4.015907,
+stock_price_js,failed,upstream_response,JSONDecodeError,1.182039,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+stock_profile_cninfo,passed,provider_success,,2.449443,
 stock_profit_forecast_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_profit_forecast_ths,passed,provider_success,,1.747178,
-stock_profit_sheet_by_quarterly_em,passed,provider_success,,16.437744,
-stock_profit_sheet_by_report_delisted_em,passed,provider_success,,1.151926,
-stock_profit_sheet_by_report_em,passed,provider_success,,18.949721,
-stock_profit_sheet_by_yearly_em,passed,provider_success,,4.332163,
+stock_profit_forecast_ths,passed,provider_success,,2.033517,
+stock_profit_sheet_by_quarterly_em,passed,provider_success,,20.369093,
+stock_profit_sheet_by_report_delisted_em,passed,provider_success,,0.829658,
+stock_profit_sheet_by_report_em,passed,provider_success,,18.942701,
+stock_profit_sheet_by_yearly_em,passed,provider_success,,4.53689,
 stock_qbzf_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_qsjy_em,passed,provider_success,,0.982906,
-stock_rank_cxd_ths,passed,provider_success,,1.615805,
-stock_rank_cxfl_ths,passed,provider_success,,2.905612,
-stock_rank_cxg_ths,passed,provider_success,,4.884595,
-stock_rank_cxsl_ths,passed,provider_success,,10.586046,
-stock_rank_forecast_cninfo,passed,provider_success,,0.948743,
-stock_rank_ljqd_ths,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_rank_ljqs_ths,passed,provider_success,,11.770002,
-stock_rank_lxsz_ths,passed,provider_success,,8.306541,
-stock_rank_lxxd_ths,passed,provider_success,,5.755983,
-stock_rank_xstp_ths,passed,provider_success,,14.988246,
-stock_rank_xxtp_ths,passed,provider_success,,24.636336,
-stock_rank_xzjp_ths,passed,provider_success,,0.71418,
-stock_register_all_em,passed,provider_success,,15.71977,
-stock_register_bj,passed,provider_success,,4.713171,
-stock_register_cyb,passed,provider_success,,5.354602,
-stock_register_db,passed,provider_success,,4.020429,
-stock_register_kcb,passed,provider_success,,3.833719,
-stock_register_sh,passed,provider_success,,3.521612,
-stock_register_sz,passed,provider_success,,3.397766,
-stock_report_disclosure,passed,provider_success,,4.485689,
-stock_report_fund_hold,passed,provider_success,,11.993275,
-stock_report_fund_hold_detail,passed,provider_success,,0.57729,
+stock_qsjy_em,passed,provider_success,,0.653893,
+stock_rank_cxd_ths,failed,akshare_runtime,ValueError,1.248775,ValueError: No tables found
+stock_rank_cxfl_ths,worker_failed,mcp_adapter,,,invalid worker output: 
+stock_rank_cxg_ths,failed,akshare_runtime,ValueError,0.851795,ValueError: No tables found
+stock_rank_cxsl_ths,worker_failed,mcp_adapter,,,invalid worker output: 
+stock_rank_forecast_cninfo,passed,provider_success,,3.011696,
+stock_rank_ljqd_ths,worker_failed,mcp_adapter,,,invalid worker output: 
+stock_rank_ljqs_ths,worker_failed,mcp_adapter,,,invalid worker output: 
+stock_rank_lxsz_ths,failed,akshare_runtime,ValueError,1.256801,ValueError: No tables found
+stock_rank_lxxd_ths,failed,akshare_runtime,ValueError,1.257886,ValueError: No tables found
+stock_rank_xstp_ths,failed,akshare_runtime,ValueError,1.327977,ValueError: No tables found
+stock_rank_xxtp_ths,worker_failed,mcp_adapter,,,invalid worker output: 
+stock_rank_xzjp_ths,passed,provider_success,,0.756885,
+stock_register_all_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_register_bj,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_register_cyb,passed,provider_success,,7.220013,
+stock_register_db,passed,provider_success,,3.472348,
+stock_register_kcb,passed,provider_success,,4.735057,
+stock_register_sh,passed,provider_success,,15.930063,
+stock_register_sz,passed,provider_success,,3.884838,
+stock_report_disclosure,passed,provider_success,,4.537343,
+stock_report_fund_hold,passed,provider_success,,13.9273,
+stock_report_fund_hold_detail,passed,provider_success,,0.469599,
 stock_repurchase_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_research_report_em,passed,provider_success,,3.994325,
-stock_restricted_release_detail_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_restricted_release_queue_em,passed,provider_success,,0.563736,
-stock_restricted_release_queue_sina,passed,provider_success,,0.754447,
-stock_restricted_release_stockholder_em,passed,provider_success,,0.714391,
-stock_restricted_release_summary_em,passed,provider_success,,0.581385,
-stock_sector_detail,passed,provider_success,,2.639635,
-stock_sector_fund_flow_hist,failed,upstream_transport,HTTPError,7.268387,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f62&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=8dec03ba335b81bf4ebdf7b29ec27d15&fs=m%3A90+t%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf184%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf204%2Cf205%2Cf124%2Cf1%2Cf13
-stock_sector_fund_flow_rank,failed,upstream_response,JSONDecodeError,1.263844,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-stock_sector_fund_flow_summary,failed,upstream_transport,HTTPError,7.703243,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f62&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=8dec03ba335b81bf4ebdf7b29ec27d15&fs=m%3A90+t%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf184%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf204%2Cf205%2Cf124%2Cf1%2Cf13
-stock_sector_spot,passed,provider_success,,0.969811,
-stock_sgt_reference_exchange_rate_sse,passed,provider_success,,2.425347,
-stock_sgt_reference_exchange_rate_szse,failed,akshare_runtime,TypeError,0.927841,"TypeError: Expected file path name or file-like object, got <class 'bytes'> type"
-stock_sgt_settlement_exchange_rate_sse,failed,upstream_transport,ConnectionError,0.706121,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-stock_sgt_settlement_exchange_rate_szse,failed,akshare_runtime,TypeError,0.939262,"TypeError: Expected file path name or file-like object, got <class 'bytes'> type"
-stock_sh_a_spot_em,failed,akshare_runtime,Push2RateLimitError,0.973249,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_share_change_cninfo,passed,provider_success,,2.388805,
-stock_share_hold_change_bse,passed,provider_success,,2.801076,
-stock_share_hold_change_sse,passed,provider_success,,3.805044,
+stock_research_report_em,passed,provider_success,,1.838107,
+stock_restricted_release_detail_em,passed,provider_success,,13.086814,
+stock_restricted_release_queue_em,passed,provider_success,,0.744295,
+stock_restricted_release_queue_sina,passed,provider_success,,0.808929,
+stock_restricted_release_stockholder_em,passed,provider_success,,0.492253,
+stock_restricted_release_summary_em,passed,provider_success,,0.590345,
+stock_sector_detail,passed,provider_success,,3.66982,
+stock_sector_fund_flow_hist,failed,upstream_transport,HTTPError,7.34287,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f62&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=8dec03ba335b81bf4ebdf7b29ec27d15&fs=m%3A90+t%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf184%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf204%2Cf205%2Cf124%2Cf1%2Cf13
+stock_sector_fund_flow_rank,failed,upstream_response,JSONDecodeError,1.297103,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+stock_sector_fund_flow_summary,failed,upstream_transport,HTTPError,8.496258,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?fid=f62&po=1&pz=100&pn=1&np=1&fltt=2&invt=2&ut=8dec03ba335b81bf4ebdf7b29ec27d15&fs=m%3A90+t%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf62%2Cf184%2Cf66%2Cf69%2Cf72%2Cf75%2Cf78%2Cf81%2Cf84%2Cf87%2Cf204%2Cf205%2Cf124%2Cf1%2Cf13
+stock_sector_spot,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_sgt_reference_exchange_rate_sse,passed,provider_success,,3.690885,
+stock_sgt_reference_exchange_rate_szse,failed,akshare_runtime,TypeError,1.194356,"TypeError: Expected file path name or file-like object, got <class 'bytes'> type"
+stock_sgt_settlement_exchange_rate_sse,passed,provider_success,,4.401656,
+stock_sgt_settlement_exchange_rate_szse,failed,akshare_runtime,TypeError,1.013495,"TypeError: Expected file path name or file-like object, got <class 'bytes'> type"
+stock_sh_a_spot_em,failed,akshare_runtime,Push2RateLimitError,1.389443,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_share_change_cninfo,passed,provider_success,,1.493442,
+stock_share_hold_change_bse,passed,provider_success,,1.974355,
+stock_share_hold_change_sse,passed,provider_success,,5.900526,
 stock_share_hold_change_szse,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_shareholder_change_ths,passed,provider_success,,2.131902,
-stock_sns_sseinfo,failed,upstream_transport,ConnectionError,0.496648,"ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-stock_sse_deal_daily,passed,provider_success,,1.05886,
-stock_sse_summary,passed,provider_success,,0.483433,
-stock_staq_net_stop,failed,akshare_runtime,Push2RateLimitError,0.972416,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_sy_em,passed,provider_success,,12.045489,
-stock_sy_hy_em,failed,akshare_runtime,TypeError,0.405481,TypeError: 'NoneType' object is not subscriptable
-stock_sy_jz_em,failed,akshare_runtime,TypeError,0.50861,TypeError: 'NoneType' object is not subscriptable
-stock_sy_profile_em,passed,provider_success,,0.668142,
-stock_sy_yq_em,passed,provider_success,,1.962072,
-stock_sz_a_spot_em,failed,akshare_runtime,Push2RateLimitError,1.269015,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_szse_area_summary,passed,provider_success,,0.816173,
-stock_szse_sector_summary,passed,provider_success,,4.902349,
-stock_szse_summary,passed,provider_success,,0.541161,
-stock_tfp_em,passed,provider_success,,3.506102,
-stock_us_daily,passed,provider_success,,1.175775,
-stock_us_famous_spot_em,failed,akshare_runtime,Push2RateLimitError,3.272627,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_us_hist,failed,akshare_runtime,Push2RateLimitError,1.004337,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_us_hist_min_em,failed,akshare_runtime,Push2RateLimitError,1.523667,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_us_pink_spot_em,failed,akshare_runtime,Push2RateLimitError,0.928192,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_shareholder_change_ths,passed,provider_success,,2.671988,
+stock_sns_sseinfo,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_sse_deal_daily,passed,provider_success,,1.81613,
+stock_sse_summary,passed,provider_success,,0.516237,
+stock_staq_net_stop,failed,akshare_runtime,Push2RateLimitError,1.103562,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_sy_em,passed,provider_success,,12.986841,
+stock_sy_hy_em,failed,akshare_runtime,TypeError,0.550738,TypeError: 'NoneType' object is not subscriptable
+stock_sy_jz_em,failed,akshare_runtime,TypeError,0.720894,TypeError: 'NoneType' object is not subscriptable
+stock_sy_profile_em,passed,provider_success,,8.279358,
+stock_sy_yq_em,passed,provider_success,,1.644248,
+stock_sz_a_spot_em,failed,akshare_runtime,Push2RateLimitError,2.70753,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_szse_area_summary,passed,provider_success,,1.048785,
+stock_szse_sector_summary,passed,provider_success,,4.508995,
+stock_szse_summary,passed,provider_success,,0.656223,
+stock_tfp_em,passed,provider_success,,6.345585,
+stock_us_daily,passed,provider_success,,1.680024,
+stock_us_famous_spot_em,failed,akshare_runtime,Push2RateLimitError,1.15186,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_us_hist,failed,akshare_runtime,Push2RateLimitError,3.158528,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_us_hist_min_em,failed,akshare_runtime,Push2RateLimitError,3.628614,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_us_pink_spot_em,failed,akshare_runtime,Push2RateLimitError,3.075867,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
 stock_us_spot,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_us_spot_em,failed,akshare_runtime,Push2RateLimitError,0.979404,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_us_valuation_baidu,passed,provider_success,,1.035148,
-stock_value_em,passed,provider_success,,3.625258,
-stock_xgsglb_em,passed,provider_success,,4.43791,
+stock_us_spot_em,failed,akshare_runtime,Push2RateLimitError,4.183775,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_us_valuation_baidu,passed,provider_success,,1.231368,
+stock_value_em,passed,provider_success,,5.568775,
+stock_xgsglb_em,passed,provider_success,,3.401156,
 stock_xgsr_ths,timeout,upstream_timeout,Timeout,,exceeded 30.0s
 stock_xjll_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_yjbb_em,passed,provider_success,,27.116078,
-stock_yjkb_em,passed,provider_success,,2.653185,
-stock_yjyg_em,passed,provider_success,,2.969318,
-stock_yysj_em,passed,provider_success,,15.14522,
-stock_yzxdr_em,passed,provider_success,,5.751481,
-stock_zcfz_bj_em,passed,provider_success,,3.942036,
+stock_yjbb_em,passed,provider_success,,22.146128,
+stock_yjkb_em,passed,provider_success,,2.800123,
+stock_yjyg_em,passed,provider_success,,3.795292,
+stock_yysj_em,passed,provider_success,,17.519218,
+stock_yzxdr_em,passed,provider_success,,6.049411,
+stock_zcfz_bj_em,passed,provider_success,,3.749189,
 stock_zcfz_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_zdhtmx_em,passed,provider_success,,22.384129,
-stock_zh_a_cdr_daily,passed,provider_success,,0.740209,
-stock_zh_a_daily,passed,provider_success,,1.346975,
-stock_zh_a_disclosure_relation_cninfo,passed,provider_success,,3.60473,
-stock_zh_a_disclosure_report_cninfo,passed,provider_success,,3.606154,
-stock_zh_a_gbjg_em,passed,provider_success,,0.55709,
-stock_zh_a_gdhs,passed,provider_success,,22.6959,
-stock_zh_a_gdhs_detail_em,passed,provider_success,,1.359204,
-stock_zh_a_hist,failed,akshare_runtime,Push2RateLimitError,0.892561,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_zh_a_hist_min_em,passed,provider_success,,0.92094,
-stock_zh_a_hist_pre_min_em,passed,provider_success,,2.154384,
-stock_zh_a_hist_tx,passed,provider_success,,15.263841,
-stock_zh_a_minute,passed,provider_success,,2.821046,
-stock_zh_a_new,passed,provider_success,,2.789451,
-stock_zh_a_new_em,failed,akshare_runtime,Push2RateLimitError,1.045336,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zdhtmx_em,passed,provider_success,,24.19976,
+stock_zh_a_cdr_daily,passed,provider_success,,0.651476,
+stock_zh_a_daily,passed,provider_success,,2.082468,
+stock_zh_a_disclosure_relation_cninfo,failed,upstream_transport,ConnectionError,3.087585,"ConnectionError: HTTPConnectionPool(host='www.cninfo.com.cn', port=80): Max retries exceeded with url: /new/data/szse_stock.json (Caused by NameResolutionError(""HTTPConnection(host='www.cninfo.com.cn', port=80): Failed to resolve 'www.cninfo.com.cn' ([Errno -2] Name or service not known)""))"
+stock_zh_a_disclosure_report_cninfo,passed,provider_success,,5.078641,
+stock_zh_a_gbjg_em,passed,provider_success,,0.467573,
+stock_zh_a_gdhs,passed,provider_success,,21.311781,
+stock_zh_a_gdhs_detail_em,passed,provider_success,,1.283526,
+stock_zh_a_hist,failed,akshare_runtime,Push2RateLimitError,2.587948,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_a_hist_min_em,failed,akshare_runtime,Push2RateLimitError,0.550375,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_a_hist_pre_min_em,passed,provider_success,,2.507173,
+stock_zh_a_hist_tx,passed,provider_success,,18.423072,
+stock_zh_a_minute,passed,provider_success,,2.275982,
+stock_zh_a_new,passed,provider_success,,2.300909,
+stock_zh_a_new_em,failed,akshare_runtime,Push2RateLimitError,2.554056,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
 stock_zh_a_spot,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_zh_a_spot_em,failed,akshare_runtime,Push2RateLimitError,0.796572,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_zh_a_spot_tx,passed,provider_success,,20.046332,
-stock_zh_a_st_em,failed,akshare_runtime,Push2RateLimitError,0.776699,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_zh_a_stop_em,failed,akshare_runtime,Push2RateLimitError,0.937746,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_a_spot_em,failed,akshare_runtime,Push2RateLimitError,1.954931,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_a_spot_tx,passed,provider_success,,18.944917,
+stock_zh_a_st_em,failed,akshare_runtime,Push2RateLimitError,1.999994,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_a_stop_em,failed,akshare_runtime,Push2RateLimitError,1.622573,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
 stock_zh_a_tick_tx_js,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_zh_ab_comparison_em,failed,upstream_transport,HTTPError,7.711258,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&fs=m%3A1%2Bb%3ABK0498%2Cm%3A0%2Bb%3ABK0498&fields=f201%2Cf202%2Cf203%2Cf196%2Cf200%2Cf197%2Cf152%2Cf12%2Cf13%2Cf14%2Cf1%2Cf2%2Cf4%2Cf3%2Cf199&fid=f199&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
-stock_zh_ah_daily,passed,provider_success,,18.591835,
-stock_zh_ah_name,passed,provider_success,,11.960541,
-stock_zh_ah_spot,passed,provider_success,,13.47092,
-stock_zh_ah_spot_em,failed,upstream_transport,HTTPError,7.806967,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&fs=b%3ADLMK0101&fields=f193%2Cf191%2Cf192%2Cf12%2Cf13%2Cf14%2Cf1%2Cf2%2Cf4%2Cf3%2Cf152%2Cf186%2Cf190%2Cf187%2Cf189%2Cf188&fid=f3&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
-stock_zh_b_daily,passed,provider_success,,2.400571,
-stock_zh_b_minute,passed,provider_success,,1.542317,
-stock_zh_b_spot,passed,provider_success,,3.366978,
-stock_zh_b_spot_em,failed,akshare_runtime,Push2RateLimitError,0.907915,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_zh_dupont_comparison_em,passed,provider_success,,0.604495,
-stock_zh_growth_comparison_em,passed,provider_success,,0.445363,
-stock_zh_index_daily,passed,provider_success,,1.266039,
-stock_zh_index_daily_em,failed,akshare_runtime,Push2RateLimitError,0.703375,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_zh_index_daily_tx,passed,provider_success,,7.326705,
-stock_zh_index_hist_csindex,passed,provider_success,,3.249553,
-stock_zh_index_spot_em,failed,akshare_runtime,Push2RateLimitError,1.060612,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
-stock_zh_index_spot_sina,passed,provider_success,,3.761306,
-stock_zh_index_value_csindex,passed,provider_success,,0.873772,
-stock_zh_kcb_daily,passed,provider_success,,2.937686,
+stock_zh_ab_comparison_em,failed,upstream_transport,HTTPError,6.990201,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&fs=m%3A1%2Bb%3ABK0498%2Cm%3A0%2Bb%3ABK0498&fields=f201%2Cf202%2Cf203%2Cf196%2Cf200%2Cf197%2Cf152%2Cf12%2Cf13%2Cf14%2Cf1%2Cf2%2Cf4%2Cf3%2Cf199&fid=f199&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
+stock_zh_ah_daily,passed,provider_success,,27.215244,
+stock_zh_ah_name,passed,provider_success,,15.552559,
+stock_zh_ah_spot,passed,provider_success,,13.308049,
+stock_zh_ah_spot_em,failed,upstream_transport,HTTPError,7.187729,HTTPError: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/clist/get?np=1&fltt=1&invt=2&fs=b%3ADLMK0101&fields=f193%2Cf191%2Cf192%2Cf12%2Cf13%2Cf14%2Cf1%2Cf2%2Cf4%2Cf3%2Cf152%2Cf186%2Cf190%2Cf187%2Cf189%2Cf188&fid=f3&pn=1&pz=100&po=1&dect=1&wbp2u=%7C0%7C0%7C0%7Cweb
+stock_zh_b_daily,passed,provider_success,,2.200127,
+stock_zh_b_minute,passed,provider_success,,2.555981,
+stock_zh_b_spot,passed,provider_success,,1.28416,
+stock_zh_b_spot_em,failed,akshare_runtime,Push2RateLimitError,1.717646,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_dupont_comparison_em,passed,provider_success,,0.37757,
+stock_zh_growth_comparison_em,passed,provider_success,,0.382696,
+stock_zh_index_daily,passed,provider_success,,4.32845,
+stock_zh_index_daily_em,failed,akshare_runtime,Push2RateLimitError,0.514929,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_index_daily_tx,passed,provider_success,,11.434537,
+stock_zh_index_hist_csindex,passed,provider_success,,2.644854,
+stock_zh_index_spot_em,failed,akshare_runtime,Push2RateLimitError,2.095538,Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。
+stock_zh_index_spot_sina,timeout,upstream_timeout,Timeout,,exceeded 30.0s
+stock_zh_index_value_csindex,passed,provider_success,,2.606014,
+stock_zh_kcb_daily,passed,provider_success,,4.48256,
 stock_zh_kcb_report_em,timeout,upstream_timeout,Timeout,,exceeded 30.0s
-stock_zh_kcb_spot,passed,provider_success,,4.421008,
-stock_zh_scale_comparison_em,passed,provider_success,,0.439982,
-stock_zh_valuation_baidu,passed,provider_success,,1.920391,
-stock_zh_valuation_comparison_em,passed,provider_success,,0.493143,
-stock_zh_vote_baidu,failed,akshare_runtime,KeyError,0.845204,KeyError: 'voteRecords'
-stock_zt_pool_dtgc_em,failed,akshare_runtime,ValueError,0.19291,ValueError: 跌停股池只能获取最近 30 个交易日的数据
-stock_zt_pool_em,passed_empty,provider_success,,1.289171,
-stock_zt_pool_previous_em,passed_empty,provider_success,,0.988202,
-stock_zt_pool_strong_em,passed_empty,provider_success,,1.09318,
-stock_zt_pool_sub_new_em,passed_empty,provider_success,,1.304427,
-stock_zt_pool_zbgc_em,failed,akshare_runtime,ValueError,0.082499,ValueError: 炸板股池只能获取最近 30 个交易日的数据
-stock_zygc_em,passed,provider_success,,0.180829,
-stock_zyjs_ths,passed,provider_success,,1.873403,
-sunrise_daily,passed,provider_success,,0.656508,
-sunrise_monthly,passed,provider_success,,0.43784,
-sw_index_first_info,passed,provider_success,,1.538202,
-sw_index_second_info,passed_empty,provider_success,,1.515148,
-sw_index_third_cons,passed,provider_success,,1.842845,
-sw_index_third_info,passed_empty,provider_success,,1.377085,
-tool_trade_date_hist_sina,passed,provider_success,,0.203899,
-video_tv,failed,upstream_response,JSONDecodeError,1.278209,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-video_variety_show,failed,upstream_response,JSONDecodeError,1.26362,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-volatility_yz_rv,passed,provider_success,,0.090836,
-xincaifu_rank,failed,upstream_transport,ConnectionError,0.118813,"ConnectionError: HTTPConnectionPool(host='service.ikuyu.cn', port=80): Max retries exceeded with url: /XinCaiFu2/pcremoting/bdListAction.do?method=getPage&callback=jsonpCallback&sortBy=&order=&type=4&keyword=&pageSize=1000&year=2022&pageNo=1&from=jsonp (Caused by NameResolutionError(""HTTPConnection(host='service.ikuyu.cn', port=80): Failed to resolve 'service.ikuyu.cn' ([Errno -5] No address associated with hostname)""))"
+stock_zh_kcb_spot,passed,provider_success,,5.050352,
+stock_zh_scale_comparison_em,passed,provider_success,,0.605412,
+stock_zh_valuation_baidu,passed,provider_success,,2.783779,
+stock_zh_valuation_comparison_em,passed,provider_success,,0.612654,
+stock_zh_vote_baidu,passed,provider_success,,4.72131,
+stock_zt_pool_dtgc_em,failed,akshare_runtime,ValueError,0.127242,ValueError: 跌停股池只能获取最近 30 个交易日的数据
+stock_zt_pool_em,passed_empty,provider_success,,1.321966,
+stock_zt_pool_previous_em,passed_empty,provider_success,,1.26924,
+stock_zt_pool_strong_em,passed_empty,provider_success,,0.932175,
+stock_zt_pool_sub_new_em,passed_empty,provider_success,,1.961531,
+stock_zt_pool_zbgc_em,failed,akshare_runtime,ValueError,0.085241,ValueError: 炸板股池只能获取最近 30 个交易日的数据
+stock_zygc_em,passed,provider_success,,1.285759,
+stock_zyjs_ths,passed,provider_success,,1.498869,
+sunrise_daily,failed,akshare_runtime,ValueError,0.152557,ValueError: No tables found
+sunrise_monthly,failed,akshare_runtime,ValueError,0.190971,ValueError: No tables found
+sw_index_first_info,passed,provider_success,,1.793381,
+sw_index_second_info,passed_empty,provider_success,,1.246302,
+sw_index_third_cons,failed,akshare_runtime,ValueError,1.521593,ValueError: No tables found
+sw_index_third_info,passed_empty,provider_success,,1.746061,
+tool_trade_date_hist_sina,passed,provider_success,,0.301191,
+video_tv,failed,upstream_response,JSONDecodeError,3.037848,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+video_variety_show,failed,upstream_response,JSONDecodeError,1.441364,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+volatility_yz_rv,passed,provider_success,,0.093144,
+xincaifu_rank,failed,upstream_response,JSONDecodeError,0.617743,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
